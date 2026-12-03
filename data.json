@@ -1,345 +1,345 @@
 {
-  "lastUpdated": "Dec 02, 2026",
+  "lastUpdated": "Dec 03, 2026",
   "indexReturns": {
-    "NASDAQ100": 8.87,
-    "SP500": 8.13,
-    "SP500_IT": 14.43,
-    "SP500_FIN": 5.71,
-    "SP500_HEALTH": 19.51,
-    "SP500_CONS_DISC": 3.26,
-    "SP500_ENERGY": 42.77,
+    "NASDAQ100": 9.54,
+    "SP500": 7.98,
+    "SP500_IT": 16.21,
+    "SP500_FIN": 4.3,
+    "SP500_HEALTH": 18.82,
+    "SP500_CONS_DISC": 2.68,
+    "SP500_ENERGY": 40.36,
     "NIFTY50": -1.82,
     "NIFTYNEXT50": 5.39,
     "NIFTYIT": -14.73,
     "NIFTYBANK": 6.82,
-    "NIFTYFINSRV": -3.53,
+    "NIFTYFINSRV": -3.56,
     "NIFTYMIDCAP100": -0.41,
     "NIFTY500": -0.19
   },
   "NASDAQ100": [
     {
       "ticker": "AAPL",
-      "ytd": 30.07
+      "ytd": 28.43
     },
     {
       "ticker": "MSFT",
-      "ytd": 1.23
+      "ytd": -0.41
     },
     {
       "ticker": "AMZN",
-      "ytd": 15.68
+      "ytd": 14.25
     },
     {
       "ticker": "NVDA",
-      "ytd": -19.18
+      "ytd": -19.96
     },
     {
       "ticker": "GOOGL",
-      "ytd": -6.69
+      "ytd": -7.26
     },
     {
       "ticker": "GOOG",
-      "ytd": -7.8
+      "ytd": -8.57
     },
     {
       "ticker": "META",
-      "ytd": -0.57
+      "ytd": -3.27
     },
     {
       "ticker": "TSLA",
-      "ytd": -3.05
+      "ytd": -3.04
     },
     {
       "ticker": "AVGO",
-      "ytd": -0.74
+      "ytd": -0.47
     },
     {
       "ticker": "COST",
-      "ytd": 31.94
+      "ytd": 32.55
     },
     {
       "ticker": "ASML",
-      "ytd": 14.26
+      "ytd": 18.29
     },
     {
       "ticker": "PEP",
-      "ytd": 3.54
+      "ytd": 1.07
     },
     {
       "ticker": "TMUS",
-      "ytd": -11.55
+      "ytd": -13.5
     },
     {
       "ticker": "CSCO",
-      "ytd": 35.47
+      "ytd": 45.3
     },
     {
       "ticker": "ADBE",
-      "ytd": -33.27
+      "ytd": -34.65
     },
     {
       "ticker": "TXN",
-      "ytd": 65.98
+      "ytd": 69.59
     },
     {
       "ticker": "AMD",
-      "ytd": 106.9
+      "ytd": 119.46
     },
     {
       "ticker": "QCOM",
-      "ytd": -1.28
+      "ytd": -0.76
     },
     {
       "ticker": "NFLX",
-      "ytd": -33.61
+      "ytd": -34.3
     },
     {
       "ticker": "AMGN",
-      "ytd": 50.88
+      "ytd": 49.59
     },
     {
       "ticker": "INTU",
-      "ytd": -56.0
+      "ytd": -56.1
     },
     {
       "ticker": "INTC",
-      "ytd": 55.46
+      "ytd": 60.13
     },
     {
       "ticker": "CMCSA",
-      "ytd": -3.02
+      "ytd": -5.2
     },
     {
       "ticker": "HON",
-      "ytd": 0.0
+      "ytd": 17.45
     },
     {
       "ticker": "BKNG",
-      "ytd": -28.27
+      "ytd": -30.03
     },
     {
       "ticker": "AMAT",
-      "ytd": 25.97
+      "ytd": 28.62
     },
     {
       "ticker": "ISRG",
-      "ytd": -26.26
+      "ytd": -25.44
     },
     {
       "ticker": "VRTX",
-      "ytd": 17.59
+      "ytd": 17.83
     },
     {
       "ticker": "ADP",
-      "ytd": 28.12
+      "ytd": 27.44
     },
     {
       "ticker": "SBUX",
-      "ytd": 35.54
+      "ytd": 33.43
     },
     {
       "ticker": "MDLZ",
-      "ytd": 28.55
+      "ytd": 27.11
     },
     {
       "ticker": "REGN",
-      "ytd": 30.16
+      "ytd": 29.62
     },
     {
       "ticker": "GILD",
-      "ytd": 46.34
+      "ytd": 43.82
     },
     {
       "ticker": "ADI",
-      "ytd": 33.21
+      "ytd": 34.86
     },
     {
       "ticker": "PANW",
-      "ytd": 123.59
+      "ytd": 157.52
     },
     {
       "ticker": "MU",
-      "ytd": 133.2
+      "ytd": 141.47
     },
     {
       "ticker": "LRCX",
-      "ytd": 9.88
+      "ytd": 14.51
     },
     {
       "ticker": "PDD",
-      "ytd": -24.38
+      "ytd": -26.28
     },
     {
       "ticker": "KLAC",
-      "ytd": 18.19
+      "ytd": 21.7
     },
     {
       "ticker": "SNPS",
-      "ytd": -11.18
+      "ytd": -11.34
     },
     {
       "ticker": "CDNS",
-      "ytd": -1.24
+      "ytd": -1.35
     },
     {
       "ticker": "MELI",
-      "ytd": -22.09
+      "ytd": -24.18
     },
     {
       "ticker": "PYPL",
-      "ytd": 4.68
+      "ytd": 0.69
     },
     {
       "ticker": "CRWD",
-      "ytd": 105.23
+      "ytd": 139.53
     },
     {
       "ticker": "ORLY",
-      "ytd": 3.56
+      "ytd": 0.56
     },
     {
       "ticker": "CSX",
-      "ytd": 46.33
+      "ytd": 46.97
     },
     {
       "ticker": "MAR",
-      "ytd": 36.59
+      "ytd": 36.34
     },
     {
       "ticker": "WDAY",
-      "ytd": -14.78
+      "ytd": -17.12
     },
     {
       "ticker": "ROP",
-      "ytd": 13.44
+      "ytd": 12.58
     },
     {
       "ticker": "ABNB",
-      "ytd": 38.34
+      "ytd": 36.97
     },
     {
       "ticker": "NTES",
-      "ytd": -27.8
+      "ytd": -28.35
     },
     {
       "ticker": "ROST",
-      "ytd": 15.53
+      "ytd": 13.85
     },
     {
       "ticker": "CHTR",
-      "ytd": -26.87
+      "ytd": -27.86
     },
     {
       "ticker": "CTAS",
-      "ytd": 23.74
+      "ytd": 19.3
     },
     {
       "ticker": "MNST",
-      "ytd": 14.67
+      "ytd": 14.92
     },
     {
       "ticker": "AEP",
-      "ytd": 15.47
+      "ytd": 15.97
     },
     {
       "ticker": "DXCM",
-      "ytd": 28.72
+      "ytd": 7.51
     },
     {
       "ticker": "IDXX",
-      "ytd": 7.62
+      "ytd": 6.28
     },
     {
       "ticker": "MRVL",
-      "ytd": 72.18
+      "ytd": 80.92
     },
     {
       "ticker": "ODFL",
-      "ytd": 16.51
+      "ytd": 17.16
     },
     {
       "ticker": "KDP",
-      "ytd": 29.93
+      "ytd": 29.13
     },
     {
       "ticker": "PAYX",
-      "ytd": 11.53
+      "ytd": 10.9
     },
     {
       "ticker": "PCAR",
-      "ytd": 1.21
+      "ytd": 2.58
     },
     {
       "ticker": "FTNT",
-      "ytd": 86.76
+      "ytd": 111.33
     },
     {
       "ticker": "LULU",
-      "ytd": -50.44
+      "ytd": -51.07
     },
     {
       "ticker": "AZN",
-      "ytd": 2.9
+      "ytd": 2.77
     },
     {
       "ticker": "CPRT",
-      "ytd": -20.76
+      "ytd": -26.48
     },
     {
       "ticker": "ON",
-      "ytd": 25.01
+      "ytd": 26.19
     },
     {
       "ticker": "FAST",
-      "ytd": 34.52
+      "ytd": 35.43
     },
     {
       "ticker": "VRSK",
-      "ytd": -6.12
+      "ytd": -10.27
     },
     {
       "ticker": "EXC",
-      "ytd": 8.3
+      "ytd": 8.25
     },
     {
       "ticker": "XEL",
-      "ytd": 12.56
+      "ytd": 12.91
     },
     {
       "ticker": "CDW",
-      "ytd": 32.4
+      "ytd": 38.81
     },
     {
       "ticker": "BKR",
-      "ytd": 6.48
+      "ytd": 6.46
     },
     {
       "ticker": "BIIB",
-      "ytd": 45.22
+      "ytd": 73.35
     },
     {
       "ticker": "CSGP",
-      "ytd": -50.19
+      "ytd": -50.43
     },
     {
       "ticker": "GEHC",
-      "ytd": 2.28
+      "ytd": 0.08
     },
     {
       "ticker": "FANG",
-      "ytd": 26.8
+      "ytd": 21.97
     },
     {
       "ticker": "DLTR",
-      "ytd": 13.92
+      "ytd": 16.21
     },
     {
       "ticker": "ANSS",
-      "ytd": -23.06
+      "ytd": -31.34
     },
     {
       "ticker": "ROK",
-      "ytd": 2.81
+      "ytd": 3.46
     },
     {
       "ticker": "WBD",
@@ -347,31 +347,31 @@
     },
     {
       "ticker": "TTD",
-      "ytd": -60.48
+      "ytd": -60.77
     },
     {
       "ticker": "MDB",
-      "ytd": -29.95
+      "ytd": -34.94
     },
     {
       "ticker": "DDOG",
-      "ytd": 37.36
+      "ytd": 42.43
     },
     {
       "ticker": "TEAM",
-      "ytd": -5.61
+      "ytd": -8.03
     },
     {
       "ticker": "ALGN",
-      "ytd": 0.97
+      "ytd": -0.72
     },
     {
       "ticker": "ILMN",
-      "ytd": 62.65
+      "ytd": 62.03
     },
     {
       "ticker": "ZS",
-      "ytd": 16.93
+      "ytd": 37.26
     },
     {
       "ticker": "SGEN",
@@ -383,273 +383,273 @@
     },
     {
       "ticker": "EBAY",
-      "ytd": 27.01
+      "ytd": 24.48
     },
     {
       "ticker": "ZM",
-      "ytd": 8.56
+      "ytd": 9.11
     },
     {
       "ticker": "ENPH",
-      "ytd": -33.84
+      "ytd": -32.44
     },
     {
       "ticker": "JD",
-      "ytd": -10.34
+      "ytd": -11.27
     },
     {
       "ticker": "LCID",
-      "ytd": -75.83
+      "ytd": -74.71
     }
   ],
   "SP500": [
     {
       "ticker": "MMM",
-      "ytd": 20.57
+      "ytd": 20.18
     },
     {
       "ticker": "AOS",
-      "ytd": -2.08
+      "ytd": -0.63
     },
     {
       "ticker": "ABT",
-      "ytd": -11.97
+      "ytd": -15.74
     },
     {
       "ticker": "ABBV",
-      "ytd": 28.2
+      "ytd": 28.28
     },
     {
       "ticker": "ACN",
-      "ytd": -7.99
+      "ytd": -1.18
     },
     {
       "ticker": "ADBE",
-      "ytd": -33.26
+      "ytd": -34.65
     },
     {
       "ticker": "AMD",
-      "ytd": 106.88
+      "ytd": 119.46
     },
     {
       "ticker": "AES",
-      "ytd": 6.44
+      "ytd": 0.0
     },
     {
       "ticker": "AFL",
-      "ytd": 16.1
+      "ytd": 14.33
     },
     {
       "ticker": "A",
-      "ytd": 35.16
+      "ytd": 32.72
     },
     {
       "ticker": "APD",
-      "ytd": 29.69
+      "ytd": 31.68
     },
     {
       "ticker": "ABNB",
-      "ytd": 38.33
+      "ytd": 36.97
     },
     {
       "ticker": "AKAM",
-      "ytd": 11.3
+      "ytd": 19.2
     },
     {
       "ticker": "ALB",
-      "ytd": -40.87
+      "ytd": -39.91
     },
     {
       "ticker": "ARE",
-      "ytd": -14.28
+      "ytd": -16.01
     },
     {
       "ticker": "ALGN",
-      "ytd": 0.97
+      "ytd": -0.72
     },
     {
       "ticker": "ALLE",
-      "ytd": 20.69
+      "ytd": 21.16
     },
     {
       "ticker": "LNT",
-      "ytd": 15.75
+      "ytd": 16.12
     },
     {
       "ticker": "ALL",
-      "ytd": 32.31
+      "ytd": 31.37
     },
     {
       "ticker": "GOOGL",
-      "ytd": -6.7
+      "ytd": -7.26
     },
     {
       "ticker": "GOOG",
-      "ytd": -7.81
+      "ytd": -8.57
     },
     {
       "ticker": "MO",
-      "ytd": 41.43
+      "ytd": 41.1
     },
     {
       "ticker": "AMZN",
-      "ytd": 15.65
+      "ytd": 14.25
     },
     {
       "ticker": "AMCR",
-      "ytd": 12.98
+      "ytd": 12.7
     },
     {
       "ticker": "AEE",
-      "ytd": 16.27
+      "ytd": 15.65
     },
     {
       "ticker": "AEP",
-      "ytd": 15.47
+      "ytd": 15.97
     },
     {
       "ticker": "AXP",
-      "ytd": -12.94
+      "ytd": -15.25
     },
     {
       "ticker": "AIG",
-      "ytd": -1.42
+      "ytd": -3.77
     },
     {
       "ticker": "AMT",
-      "ytd": 7.57
+      "ytd": 7.18
     },
     {
       "ticker": "AWK",
-      "ytd": 20.68
+      "ytd": 22.35
     },
     {
       "ticker": "AMP",
-      "ytd": 4.37
+      "ytd": 2.4
     },
     {
       "ticker": "AME",
-      "ytd": 16.47
+      "ytd": 16.76
     },
     {
       "ticker": "AMGN",
-      "ytd": 50.86
+      "ytd": 49.59
     },
     {
       "ticker": "APH",
-      "ytd": 19.75
+      "ytd": 18.09
     },
     {
       "ticker": "ADI",
-      "ytd": 33.21
+      "ytd": 34.86
     },
     {
       "ticker": "AON",
-      "ytd": -0.26
+      "ytd": -2.0
     },
     {
       "ticker": "APA",
-      "ytd": 94.97
+      "ytd": 83.33
     },
     {
       "ticker": "APO",
-      "ytd": -14.15
+      "ytd": -13.75
     },
     {
       "ticker": "AAPL",
-      "ytd": 30.06
+      "ytd": 28.43
     },
     {
       "ticker": "AMAT",
-      "ytd": 25.93
+      "ytd": 28.62
     },
     {
       "ticker": "APP",
-      "ytd": -31.63
+      "ytd": -35.17
     },
     {
       "ticker": "APTV",
-      "ytd": -51.47
+      "ytd": -51.48
     },
     {
       "ticker": "ACGL",
-      "ytd": 13.26
+      "ytd": 11.19
     },
     {
       "ticker": "ADM",
-      "ytd": 18.55
+      "ytd": 17.08
     },
     {
       "ticker": "ARES",
-      "ytd": -14.3
+      "ytd": -12.83
     },
     {
       "ticker": "ANET",
-      "ytd": 48.62
+      "ytd": 50.56
     },
     {
       "ticker": "AJG",
-      "ytd": 13.18
+      "ytd": 13.42
     },
     {
       "ticker": "AIZ",
-      "ytd": 33.76
+      "ytd": 32.72
     },
     {
       "ticker": "T",
-      "ytd": -1.5
+      "ytd": -2.35
     },
     {
       "ticker": "ATO",
-      "ytd": 4.36
+      "ytd": 4.73
     },
     {
       "ticker": "ADSK",
-      "ytd": -11.58
+      "ytd": -17.31
     },
     {
       "ticker": "ADP",
-      "ytd": 28.12
+      "ytd": 27.44
     },
     {
       "ticker": "AZO",
-      "ytd": -2.75
+      "ytd": -4.46
     },
     {
       "ticker": "AVY",
-      "ytd": 3.49
+      "ytd": 4.02
     },
     {
       "ticker": "AXON",
-      "ytd": -38.98
+      "ytd": -36.01
     },
     {
       "ticker": "BKR",
-      "ytd": 6.48
+      "ytd": 6.46
     },
     {
       "ticker": "BALL",
-      "ytd": 26.49
+      "ytd": 26.17
     },
     {
       "ticker": "BAC",
-      "ytd": -10.98
+      "ytd": -13.76
     },
     {
       "ticker": "BAX",
-      "ytd": 33.16
+      "ytd": 33.52
     },
     {
       "ticker": "BDX",
-      "ytd": 43.26
+      "ytd": 43.1
     },
     {
       "ticker": "BRK-B",
-      "ytd": 15.45
+      "ytd": 15.62
     },
     {
       "ticker": "BBY",
-      "ytd": 56.62
+      "ytd": 56.92
     },
     {
       "ticker": "TECH",
@@ -657,415 +657,415 @@
     },
     {
       "ticker": "BIIB",
-      "ytd": 45.22
+      "ytd": 73.35
     },
     {
       "ticker": "BLK",
-      "ytd": 10.21
+      "ytd": 8.51
     },
     {
       "ticker": "BX",
-      "ytd": -19.36
+      "ytd": -18.66
     },
     {
       "ticker": "XYZ",
-      "ytd": 24.85
+      "ytd": 19.91
     },
     {
       "ticker": "BE",
-      "ytd": 131.19
+      "ytd": 130.2
     },
     {
       "ticker": "BNY",
-      "ytd": 31.77
+      "ytd": 28.68
     },
     {
       "ticker": "BA",
-      "ytd": -23.39
+      "ytd": -23.8
     },
     {
       "ticker": "BKNG",
-      "ytd": -28.25
+      "ytd": -30.03
     },
     {
       "ticker": "BSX",
-      "ytd": -53.13
+      "ytd": -53.44
     },
     {
       "ticker": "BMY",
-      "ytd": 21.46
+      "ytd": 21.9
     },
     {
       "ticker": "AVGO",
-      "ytd": -0.7
+      "ytd": -0.47
     },
     {
       "ticker": "BR",
-      "ytd": -16.3
+      "ytd": -17.34
     },
     {
       "ticker": "BRO",
-      "ytd": -1.56
+      "ytd": -1.6
     },
     {
       "ticker": "BF-B",
-      "ytd": 14.06
+      "ytd": 16.3
     },
     {
       "ticker": "BG",
-      "ytd": 2.43
+      "ytd": 2.55
     },
     {
       "ticker": "BXP",
-      "ytd": -3.22
+      "ytd": -3.35
     },
     {
       "ticker": "CHRW",
-      "ytd": -10.07
+      "ytd": -8.74
     },
     {
       "ticker": "CDNS",
-      "ytd": -1.24
+      "ytd": -1.35
     },
     {
       "ticker": "CPT",
-      "ytd": -8.04
+      "ytd": -7.98
     },
     {
       "ticker": "COF",
-      "ytd": -24.25
+      "ytd": -26.47
     },
     {
       "ticker": "CAH",
-      "ytd": 29.58
+      "ytd": 31.29
     },
     {
       "ticker": "CCL",
-      "ytd": -3.39
+      "ytd": -2.9
     },
     {
       "ticker": "CARR",
-      "ytd": 3.42
+      "ytd": 7.12
     },
     {
       "ticker": "CVNA",
-      "ytd": -8.28
+      "ytd": -11.26
     },
     {
       "ticker": "CASY",
-      "ytd": 26.87
+      "ytd": 28.17
     },
     {
       "ticker": "CAT",
-      "ytd": 0.38
+      "ytd": 0.46
     },
     {
       "ticker": "CBOE",
-      "ytd": 51.57
+      "ytd": 50.48
     },
     {
       "ticker": "CBRE",
-      "ytd": -14.34
+      "ytd": -15.51
     },
     {
       "ticker": "CDW",
-      "ytd": 32.4
+      "ytd": 38.81
     },
     {
       "ticker": "COR",
-      "ytd": 4.85
+      "ytd": 4.75
     },
     {
       "ticker": "CNC",
-      "ytd": 52.9
+      "ytd": 55.36
     },
     {
       "ticker": "CNP",
-      "ytd": 9.47
+      "ytd": 10.41
     },
     {
       "ticker": "CF",
-      "ytd": 54.53
+      "ytd": 52.99
     },
     {
       "ticker": "CRL",
-      "ytd": 79.46
+      "ytd": 77.62
     },
     {
       "ticker": "SCHW",
-      "ytd": -6.53
+      "ytd": -9.67
     },
     {
       "ticker": "CHTR",
-      "ytd": -27.02
+      "ytd": -27.86
     },
     {
       "ticker": "CVX",
-      "ytd": 43.94
+      "ytd": 41.16
     },
     {
       "ticker": "CMG",
-      "ytd": 2.76
+      "ytd": 2.96
     },
     {
       "ticker": "CB",
-      "ytd": 22.61
+      "ytd": 21.68
     },
     {
       "ticker": "CHD",
-      "ytd": 37.36
+      "ytd": 39.0
     },
     {
       "ticker": "CIEN",
-      "ytd": 19.76
+      "ytd": 19.24
     },
     {
       "ticker": "CI",
-      "ytd": -2.06
+      "ytd": -1.91
     },
     {
       "ticker": "CINF",
-      "ytd": 19.54
+      "ytd": 17.52
     },
     {
       "ticker": "CTAS",
-      "ytd": 23.74
+      "ytd": 19.3
     },
     {
       "ticker": "CSCO",
-      "ytd": 35.47
+      "ytd": 45.3
     },
     {
       "ticker": "C",
-      "ytd": 2.88
+      "ytd": 1.14
     },
     {
       "ticker": "CFG",
-      "ytd": 7.15
+      "ytd": 3.94
     },
     {
       "ticker": "CLX",
-      "ytd": 14.18
+      "ytd": 16.69
     },
     {
       "ticker": "CME",
-      "ytd": 24.18
+      "ytd": 21.58
     },
     {
       "ticker": "CMS",
-      "ytd": 4.25
+      "ytd": 3.81
     },
     {
       "ticker": "KO",
-      "ytd": 41.48
+      "ytd": 40.67
     },
     {
       "ticker": "CTSH",
-      "ytd": -19.9
+      "ytd": -18.54
     },
     {
       "ticker": "COHR",
-      "ytd": 34.34
+      "ytd": 38.96
     },
     {
       "ticker": "COIN",
-      "ytd": -54.06
+      "ytd": -58.83
     },
     {
       "ticker": "CL",
-      "ytd": 29.29
+      "ytd": 29.77
     },
     {
       "ticker": "CMCSA",
-      "ytd": -3.02
+      "ytd": -5.2
     },
     {
       "ticker": "FIX",
-      "ytd": 25.13
+      "ytd": 24.9
     },
     {
       "ticker": "COP",
-      "ytd": 50.33
+      "ytd": 46.29
     },
     {
       "ticker": "ED",
-      "ytd": 23.21
+      "ytd": 24.29
     },
     {
       "ticker": "STZ",
-      "ytd": 5.98
+      "ytd": 5.44
     },
     {
       "ticker": "CEG",
-      "ytd": -28.14
+      "ytd": -27.63
     },
     {
       "ticker": "COO",
-      "ytd": -26.74
+      "ytd": -28.76
     },
     {
       "ticker": "CPRT",
-      "ytd": -20.76
+      "ytd": -26.48
     },
     {
       "ticker": "GLW",
-      "ytd": 29.78
+      "ytd": 32.95
     },
     {
       "ticker": "CPAY",
-      "ytd": 53.51
+      "ytd": 54.21
     },
     {
       "ticker": "CSGP",
-      "ytd": -50.19
+      "ytd": -50.43
     },
     {
       "ticker": "COST",
-      "ytd": 31.95
+      "ytd": 32.55
     },
     {
       "ticker": "CRH",
-      "ytd": -23.77
+      "ytd": -22.55
     },
     {
       "ticker": "CRWD",
-      "ytd": 105.34
+      "ytd": 139.53
     },
     {
       "ticker": "CCI",
-      "ytd": -1.86
+      "ytd": -2.99
     },
     {
       "ticker": "CSX",
-      "ytd": 46.33
+      "ytd": 46.97
     },
     {
       "ticker": "CMI",
-      "ytd": -11.0
+      "ytd": -11.19
     },
     {
       "ticker": "CVS",
-      "ytd": 6.49
+      "ytd": 9.73
     },
     {
       "ticker": "DHR",
-      "ytd": 0.33
+      "ytd": -0.28
     },
     {
       "ticker": "DRI",
-      "ytd": 34.43
+      "ytd": 34.46
     },
     {
       "ticker": "DDOG",
-      "ytd": 37.41
+      "ytd": 42.43
     },
     {
       "ticker": "DVA",
-      "ytd": 40.99
+      "ytd": 42.17
     },
     {
       "ticker": "DECK",
-      "ytd": -22.54
+      "ytd": -24.17
     },
     {
       "ticker": "DE",
-      "ytd": 40.33
+      "ytd": 43.76
     },
     {
       "ticker": "DELL",
-      "ytd": 181.82
+      "ytd": 197.45
     },
     {
       "ticker": "DAL",
-      "ytd": 21.53
+      "ytd": 22.93
     },
     {
       "ticker": "DVN",
-      "ytd": 21.53
+      "ytd": 16.83
     },
     {
       "ticker": "DXCM",
-      "ytd": 28.69
+      "ytd": 7.51
     },
     {
       "ticker": "FANG",
-      "ytd": 26.88
+      "ytd": 21.97
     },
     {
       "ticker": "DLR",
-      "ytd": 12.3
+      "ytd": 12.72
     },
     {
       "ticker": "DG",
-      "ytd": -1.97
+      "ytd": -0.16
     },
     {
       "ticker": "DLTR",
-      "ytd": 13.88
+      "ytd": 16.21
     },
     {
       "ticker": "D",
-      "ytd": 21.96
+      "ytd": 21.54
     },
     {
       "ticker": "DPZ",
-      "ytd": -15.74
+      "ytd": -14.71
     },
     {
       "ticker": "DASH",
-      "ytd": -20.04
+      "ytd": -20.59
     },
     {
       "ticker": "DOV",
-      "ytd": 9.69
+      "ytd": 9.25
     },
     {
       "ticker": "DOW",
-      "ytd": 28.12
+      "ytd": 26.47
     },
     {
       "ticker": "DHI",
-      "ytd": 2.61
+      "ytd": 2.19
     },
     {
       "ticker": "DTE",
-      "ytd": 9.3
+      "ytd": 9.1
     },
     {
       "ticker": "DUK",
-      "ytd": 15.84
+      "ytd": 15.75
     },
     {
       "ticker": "DD",
-      "ytd": 30.32
+      "ytd": 32.85
     },
     {
       "ticker": "ETN",
-      "ytd": 9.2
+      "ytd": 10.02
     },
     {
       "ticker": "EBAY",
-      "ytd": 27.01
+      "ytd": 24.48
     },
     {
       "ticker": "ECHO",
-      "ytd": -15.49
+      "ytd": -16.63
     },
     {
       "ticker": "ECL",
-      "ytd": 19.47
+      "ytd": 19.87
     },
     {
       "ticker": "EIX",
-      "ytd": 10.48
+      "ytd": 11.3
     },
     {
       "ticker": "EW",
-      "ytd": 23.24
+      "ytd": 23.0
     },
     {
       "ticker": "ELV",
-      "ytd": 8.65
+      "ytd": 10.98
     },
     {
       "ticker": "EME",
@@ -1073,119 +1073,119 @@
     },
     {
       "ticker": "EMR",
-      "ytd": 27.01
+      "ytd": 26.66
     },
     {
       "ticker": "ETR",
-      "ytd": 20.35
+      "ytd": 20.19
     },
     {
       "ticker": "EOG",
-      "ytd": 49.03
+      "ytd": 44.04
     },
     {
       "ticker": "EQT",
-      "ytd": 0.22
+      "ytd": -2.72
     },
     {
       "ticker": "EFX",
-      "ytd": -14.12
+      "ytd": -16.26
     },
     {
       "ticker": "EQIX",
-      "ytd": 36.14
+      "ytd": 35.78
     },
     {
       "ticker": "ERIE",
-      "ytd": 2.27
+      "ytd": 1.33
     },
     {
       "ticker": "ESS",
-      "ytd": 9.14
+      "ytd": 9.82
     },
     {
       "ticker": "EL",
-      "ytd": 11.5
+      "ytd": 10.26
     },
     {
       "ticker": "EG",
-      "ytd": 30.07
+      "ytd": 26.93
     },
     {
       "ticker": "EVRG",
-      "ytd": 25.09
+      "ytd": 24.88
     },
     {
       "ticker": "P",
-      "ytd": 60.82
+      "ytd": 72.9
     },
     {
       "ticker": "ES",
-      "ytd": 9.81
+      "ytd": 9.25
     },
     {
       "ticker": "EXC",
-      "ytd": 8.3
+      "ytd": 8.25
     },
     {
       "ticker": "EXE",
-      "ytd": -17.46
+      "ytd": -19.67
     },
     {
       "ticker": "EXPE",
-      "ytd": -9.26
+      "ytd": -9.9
     },
     {
       "ticker": "EXPD",
-      "ytd": 37.64
+      "ytd": 38.2
     },
     {
       "ticker": "EXR",
-      "ytd": 25.63
+      "ytd": 26.9
     },
     {
       "ticker": "XOM",
-      "ytd": 37.35
+      "ytd": 35.06
     },
     {
       "ticker": "FFIV",
-      "ytd": 29.69
+      "ytd": 52.71
     },
     {
       "ticker": "FDS",
-      "ytd": 17.21
+      "ytd": 15.78
     },
     {
       "ticker": "FICO",
-      "ytd": -57.62
+      "ytd": -59.64
     },
     {
       "ticker": "FAST",
-      "ytd": 34.51
+      "ytd": 35.43
     },
     {
       "ticker": "FRT",
-      "ytd": 17.46
+      "ytd": 17.01
     },
     {
       "ticker": "FDX",
-      "ytd": 39.32
+      "ytd": 39.17
     },
     {
       "ticker": "FDXF",
-      "ytd": -12.37
+      "ytd": -11.89
     },
     {
       "ticker": "FERG",
-      "ytd": 17.11
+      "ytd": 17.56
     },
     {
       "ticker": "FIS",
-      "ytd": -57.8
+      "ytd": -58.91
     },
     {
       "ticker": "FITB",
-      "ytd": 9.52
+      "ytd": 6.89
     },
     {
       "ticker": "FSLR",
@@ -1193,975 +1193,975 @@
     },
     {
       "ticker": "FE",
-      "ytd": 8.95
+      "ytd": 8.47
     },
     {
       "ticker": "FISV",
-      "ytd": -12.47
+      "ytd": -15.93
     },
     {
       "ticker": "FLEX",
-      "ytd": 25.63
+      "ytd": 25.85
     },
     {
       "ticker": "F",
-      "ytd": -8.11
+      "ytd": -11.14
     },
     {
       "ticker": "FTNT",
-      "ytd": 86.67
+      "ytd": 111.33
     },
     {
       "ticker": "FTV",
-      "ytd": 23.26
+      "ytd": 23.3
     },
     {
       "ticker": "FOXA",
-      "ytd": -6.37
+      "ytd": -8.14
     },
     {
       "ticker": "FOX",
-      "ytd": -6.07
+      "ytd": -7.88
     },
     {
       "ticker": "BEN",
-      "ytd": 52.66
+      "ytd": 50.94
     },
     {
       "ticker": "FCX",
-      "ytd": 3.27
+      "ytd": 4.6
     },
     {
       "ticker": "GRMN",
-      "ytd": 46.2
+      "ytd": 44.61
     },
     {
       "ticker": "IT",
-      "ytd": -21.48
+      "ytd": -21.95
     },
     {
       "ticker": "GE",
-      "ytd": 6.41
+      "ytd": 6.31
     },
     {
       "ticker": "GEHC",
-      "ytd": 2.26
+      "ytd": 0.08
     },
     {
       "ticker": "GEV",
-      "ytd": 20.14
+      "ytd": 24.12
     },
     {
       "ticker": "GEN",
-      "ytd": 22.86
+      "ytd": 22.47
     },
     {
       "ticker": "GNRC",
-      "ytd": 64.85
+      "ytd": 66.39
     },
     {
       "ticker": "GD",
-      "ytd": 10.83
+      "ytd": 10.93
     },
     {
       "ticker": "GIS",
-      "ytd": -19.9
+      "ytd": -22.07
     },
     {
       "ticker": "GM",
-      "ytd": 5.35
+      "ytd": 1.41
     },
     {
       "ticker": "GPC",
-      "ytd": 2.75
+      "ytd": 1.85
     },
     {
       "ticker": "GILD",
-      "ytd": 46.33
+      "ytd": 43.82
     },
     {
       "ticker": "GPN",
-      "ytd": 28.83
+      "ytd": 27.82
     },
     {
       "ticker": "GL",
-      "ytd": 11.49
+      "ytd": 12.2
     },
     {
       "ticker": "GDDY",
-      "ytd": -13.2
+      "ytd": -17.19
     },
     {
       "ticker": "GS",
-      "ytd": -5.47
+      "ytd": -5.95
     },
     {
       "ticker": "HAL",
-      "ytd": 11.4
+      "ytd": 8.69
     },
     {
       "ticker": "HIG",
-      "ytd": 1.5
+      "ytd": -0.35
     },
     {
       "ticker": "HAS",
-      "ytd": 40.89
+      "ytd": 38.71
     },
     {
       "ticker": "HCA",
-      "ytd": -2.36
+      "ytd": -1.27
     },
     {
       "ticker": "DOC",
-      "ytd": 34.16
+      "ytd": 34.58
     },
     {
       "ticker": "HSIC",
-      "ytd": 9.27
+      "ytd": 9.28
     },
     {
       "ticker": "HSY",
-      "ytd": 1.8
+      "ytd": 0.01
     },
     {
       "ticker": "HPE",
-      "ytd": 92.17
+      "ytd": 101.01
     },
     {
       "ticker": "HLT",
-      "ytd": 27.08
+      "ytd": 26.15
     },
     {
       "ticker": "HD",
-      "ytd": 5.37
+      "ytd": 4.84
     },
     {
       "ticker": "HONA",
-      "ytd": -14.33
+      "ytd": -13.66
     },
     {
       "ticker": "HON",
-      "ytd": 15.6
+      "ytd": 17.45
     },
     {
       "ticker": "HRL",
-      "ytd": -0.56
+      "ytd": -11.96
     },
     {
       "ticker": "HST",
-      "ytd": 48.56
+      "ytd": 49.58
     },
     {
       "ticker": "HWM",
-      "ytd": 8.88
+      "ytd": 9.52
     },
     {
       "ticker": "HPQ",
-      "ytd": 46.21
+      "ytd": 48.09
     },
     {
       "ticker": "HUBB",
-      "ytd": -1.81
+      "ytd": -0.53
     },
     {
       "ticker": "HUM",
-      "ytd": 63.12
+      "ytd": 64.81
     },
     {
       "ticker": "HBAN",
-      "ytd": -13.29
+      "ytd": -15.55
     },
     {
       "ticker": "HII",
-      "ytd": -10.74
+      "ytd": -9.55
     },
     {
       "ticker": "IBM",
-      "ytd": -10.96
+      "ytd": -3.19
     },
     {
       "ticker": "IEX",
-      "ytd": 36.11
+      "ytd": 35.15
     },
     {
       "ticker": "IDXX",
-      "ytd": 7.62
+      "ytd": 6.28
     },
     {
       "ticker": "ITW",
-      "ytd": 17.16
+      "ytd": 16.66
     },
     {
       "ticker": "ILMN",
-      "ytd": 62.67
+      "ytd": 62.03
     },
     {
       "ticker": "INCY",
-      "ytd": 16.21
+      "ytd": 15.72
     },
     {
       "ticker": "IR",
-      "ytd": 11.21
+      "ytd": 11.03
     },
     {
       "ticker": "PODD",
-      "ytd": -51.73
+      "ytd": -53.3
     },
     {
       "ticker": "INTC",
-      "ytd": 55.46
+      "ytd": 60.13
     },
     {
       "ticker": "IBKR",
-      "ytd": 15.47
+      "ytd": 15.32
     },
     {
       "ticker": "ICE",
-      "ytd": 14.07
+      "ytd": 11.56
     },
     {
       "ticker": "IFF",
-      "ytd": 25.98
+      "ytd": 26.75
     },
     {
       "ticker": "IP",
-      "ytd": -17.72
+      "ytd": -16.01
     },
     {
       "ticker": "INTU",
-      "ytd": -55.99
+      "ytd": -56.1
     },
     {
       "ticker": "ISRG",
-      "ytd": -26.27
+      "ytd": -25.44
     },
     {
       "ticker": "IVZ",
-      "ytd": 12.58
+      "ytd": 12.31
     },
     {
       "ticker": "INVH",
-      "ytd": 3.67
+      "ytd": 2.77
     },
     {
       "ticker": "IQV",
-      "ytd": 17.23
+      "ytd": 15.69
     },
     {
       "ticker": "IRM",
-      "ytd": 31.48
+      "ytd": 31.26
     },
     {
       "ticker": "JBHT",
-      "ytd": 23.14
+      "ytd": 22.35
     },
     {
       "ticker": "JBL",
-      "ytd": 7.52
+      "ytd": 7.34
     },
     {
       "ticker": "JKHY",
-      "ytd": 1.71
+      "ytd": -2.05
     },
     {
       "ticker": "J",
-      "ytd": 13.04
+      "ytd": 14.85
     },
     {
       "ticker": "JNJ",
-      "ytd": 31.9
-    },
-    {
-      "ticker": "JCI",
-      "ytd": 18.4
-    },
-    {
-      "ticker": "JPM",
-      "ytd": 2.24
-    },
-    {
-      "ticker": "KDP",
-      "ytd": 29.91
-    },
-    {
-      "ticker": "KEY",
-      "ytd": -0.69
-    },
-    {
-      "ticker": "KEYS",
-      "ytd": 45.39
-    },
-    {
-      "ticker": "KMB",
-      "ytd": 10.99
-    },
-    {
-      "ticker": "KIM",
-      "ytd": 30.74
-    },
-    {
-      "ticker": "KMI",
-      "ytd": 26.31
-    },
-    {
-      "ticker": "KKR",
-      "ytd": -24.11
-    },
-    {
-      "ticker": "KLAC",
-      "ytd": 18.12
-    },
-    {
-      "ticker": "KHC",
-      "ytd": 9.77
-    },
-    {
-      "ticker": "KR",
-      "ytd": 9.24
-    },
-    {
-      "ticker": "LHX",
-      "ytd": -10.73
-    },
-    {
-      "ticker": "LH",
-      "ytd": 52.6
-    },
-    {
-      "ticker": "LRCX",
-      "ytd": 9.88
-    },
-    {
-      "ticker": "LVS",
-      "ytd": -42.12
-    },
-    {
-      "ticker": "LDOS",
-      "ytd": -27.15
-    },
-    {
-      "ticker": "LEN",
-      "ytd": -22.23
-    },
-    {
-      "ticker": "LII",
-      "ytd": -29.8
-    },
-    {
-      "ticker": "LLY",
-      "ytd": 31.08
-    },
-    {
-      "ticker": "LIN",
-      "ytd": 22.76
-    },
-    {
-      "ticker": "LYV",
-      "ytd": 30.91
-    },
-    {
-      "ticker": "LMT",
-      "ytd": 25.05
-    },
-    {
-      "ticker": "L",
-      "ytd": 4.42
-    },
-    {
-      "ticker": "LOW",
-      "ytd": -1.95
-    },
-    {
-      "ticker": "LULU",
-      "ytd": -50.44
-    },
-    {
-      "ticker": "LITE",
-      "ytd": 52.81
-    },
-    {
-      "ticker": "LYB",
-      "ytd": 33.58
-    },
-    {
-      "ticker": "MTB",
-      "ytd": 7.37
-    },
-    {
-      "ticker": "MPC",
-      "ytd": 132.65
-    },
-    {
-      "ticker": "MAR",
-      "ytd": 36.59
-    },
-    {
-      "ticker": "MRSH",
-      "ytd": 19.79
-    },
-    {
-      "ticker": "MLM",
-      "ytd": -14.44
-    },
-    {
-      "ticker": "MRVL",
-      "ytd": 72.23
-    },
-    {
-      "ticker": "MAS",
-      "ytd": 37.66
-    },
-    {
-      "ticker": "MA",
-      "ytd": 20.53
-    },
-    {
-      "ticker": "MKC",
-      "ytd": -25.69
-    },
-    {
-      "ticker": "MCD",
-      "ytd": -6.17
-    },
-    {
-      "ticker": "MCK",
-      "ytd": 28.29
-    },
-    {
-      "ticker": "MDT",
-      "ytd": 0.12
-    },
-    {
-      "ticker": "MRK",
-      "ytd": 37.99
-    },
-    {
-      "ticker": "META",
-      "ytd": -0.64
-    },
-    {
-      "ticker": "MET",
-      "ytd": 29.48
-    },
-    {
-      "ticker": "MTD",
-      "ytd": 21.13
-    },
-    {
-      "ticker": "MGM",
-      "ytd": -7.41
-    },
-    {
-      "ticker": "MCHP",
-      "ytd": -1.43
-    },
-    {
-      "ticker": "MU",
-      "ytd": 133.23
-    },
-    {
-      "ticker": "MSFT",
-      "ytd": 1.19
-    },
-    {
-      "ticker": "MAA",
-      "ytd": -11.91
-    },
-    {
-      "ticker": "MRNA",
-      "ytd": 718.7
-    },
-    {
-      "ticker": "MDLZ",
-      "ytd": 28.53
-    },
-    {
-      "ticker": "MPWR",
-      "ytd": 49.28
-    },
-    {
-      "ticker": "MNST",
-      "ytd": 14.67
-    },
-    {
-      "ticker": "MCO",
-      "ytd": -1.52
-    },
-    {
-      "ticker": "MS",
-      "ytd": -0.83
-    },
-    {
-      "ticker": "MOS",
-      "ytd": -11.0
-    },
-    {
-      "ticker": "MSI",
-      "ytd": 47.06
-    },
-    {
-      "ticker": "MSCI",
-      "ytd": 19.6
-    },
-    {
-      "ticker": "NDAQ",
-      "ytd": 18.4
-    },
-    {
-      "ticker": "NTAP",
-      "ytd": 58.97
-    },
-    {
-      "ticker": "NFLX",
-      "ytd": -33.63
-    },
-    {
-      "ticker": "NEM",
-      "ytd": 7.64
-    },
-    {
-      "ticker": "NWSA",
-      "ytd": -0.32
-    },
-    {
-      "ticker": "NWS",
-      "ytd": -2.71
-    },
-    {
-      "ticker": "NEE",
-      "ytd": 11.75
-    },
-    {
-      "ticker": "NKE",
-      "ytd": -41.63
-    },
-    {
-      "ticker": "NI",
-      "ytd": 10.03
-    },
-    {
-      "ticker": "NDSN",
-      "ytd": 40.79
-    },
-    {
-      "ticker": "NSC",
-      "ytd": 18.12
-    },
-    {
-      "ticker": "NTRS",
-      "ytd": 26.38
-    },
-    {
-      "ticker": "NOC",
-      "ytd": -1.68
-    },
-    {
-      "ticker": "NCLH",
-      "ytd": -15.15
-    },
-    {
-      "ticker": "NRG",
-      "ytd": -36.97
-    },
-    {
-      "ticker": "NUE",
-      "ytd": 54.29
-    },
-    {
-      "ticker": "NVDA",
-      "ytd": -19.21
-    },
-    {
-      "ticker": "NVR",
-      "ytd": -21.76
-    },
-    {
-      "ticker": "NXPI",
-      "ytd": 23.03
-    },
-    {
-      "ticker": "ORLY",
-      "ytd": 3.59
-    },
-    {
-      "ticker": "OXY",
-      "ytd": 35.03
-    },
-    {
-      "ticker": "OKTA",
-      "ytd": 155.38
-    },
-    {
-      "ticker": "ODFL",
-      "ytd": 16.51
-    },
-    {
-      "ticker": "OMC",
-      "ytd": 17.38
-    },
-    {
-      "ticker": "ON",
-      "ytd": 25.03
-    },
-    {
-      "ticker": "OKE",
       "ytd": 30.2
     },
     {
+      "ticker": "JCI",
+      "ytd": 21.76
+    },
+    {
+      "ticker": "JPM",
+      "ytd": 0.49
+    },
+    {
+      "ticker": "KDP",
+      "ytd": 29.13
+    },
+    {
+      "ticker": "KEY",
+      "ytd": -3.47
+    },
+    {
+      "ticker": "KEYS",
+      "ytd": 46.68
+    },
+    {
+      "ticker": "KMB",
+      "ytd": 12.21
+    },
+    {
+      "ticker": "KIM",
+      "ytd": 30.97
+    },
+    {
+      "ticker": "KMI",
+      "ytd": 23.99
+    },
+    {
+      "ticker": "KKR",
+      "ytd": -24.35
+    },
+    {
+      "ticker": "KLAC",
+      "ytd": 21.7
+    },
+    {
+      "ticker": "KHC",
+      "ytd": 9.75
+    },
+    {
+      "ticker": "KR",
+      "ytd": 10.07
+    },
+    {
+      "ticker": "LHX",
+      "ytd": -10.29
+    },
+    {
+      "ticker": "LH",
+      "ytd": 51.04
+    },
+    {
+      "ticker": "LRCX",
+      "ytd": 14.51
+    },
+    {
+      "ticker": "LVS",
+      "ytd": -44.01
+    },
+    {
+      "ticker": "LDOS",
+      "ytd": -22.53
+    },
+    {
+      "ticker": "LEN",
+      "ytd": -22.58
+    },
+    {
+      "ticker": "LII",
+      "ytd": -26.55
+    },
+    {
+      "ticker": "LLY",
+      "ytd": 29.53
+    },
+    {
+      "ticker": "LIN",
+      "ytd": 24.29
+    },
+    {
+      "ticker": "LYV",
+      "ytd": 30.34
+    },
+    {
+      "ticker": "LMT",
+      "ytd": 27.39
+    },
+    {
+      "ticker": "L",
+      "ytd": 3.55
+    },
+    {
+      "ticker": "LOW",
+      "ytd": -1.45
+    },
+    {
+      "ticker": "LULU",
+      "ytd": -51.07
+    },
+    {
+      "ticker": "LITE",
+      "ytd": 58.67
+    },
+    {
+      "ticker": "LYB",
+      "ytd": 29.83
+    },
+    {
+      "ticker": "MTB",
+      "ytd": 5.1
+    },
+    {
+      "ticker": "MPC",
+      "ytd": 130.84
+    },
+    {
+      "ticker": "MAR",
+      "ytd": 36.34
+    },
+    {
+      "ticker": "MRSH",
+      "ytd": 19.55
+    },
+    {
+      "ticker": "MLM",
+      "ytd": -11.04
+    },
+    {
+      "ticker": "MRVL",
+      "ytd": 80.92
+    },
+    {
+      "ticker": "MAS",
+      "ytd": 37.31
+    },
+    {
+      "ticker": "MA",
+      "ytd": 19.18
+    },
+    {
+      "ticker": "MKC",
+      "ytd": -26.03
+    },
+    {
+      "ticker": "MCD",
+      "ytd": -4.86
+    },
+    {
+      "ticker": "MCK",
+      "ytd": 28.6
+    },
+    {
+      "ticker": "MDT",
+      "ytd": -0.73
+    },
+    {
+      "ticker": "MRK",
+      "ytd": 36.87
+    },
+    {
+      "ticker": "META",
+      "ytd": -3.27
+    },
+    {
+      "ticker": "MET",
+      "ytd": 27.22
+    },
+    {
+      "ticker": "MTD",
+      "ytd": 20.29
+    },
+    {
+      "ticker": "MGM",
+      "ytd": -8.3
+    },
+    {
+      "ticker": "MCHP",
+      "ytd": 5.39
+    },
+    {
+      "ticker": "MU",
+      "ytd": 141.47
+    },
+    {
+      "ticker": "MSFT",
+      "ytd": -0.41
+    },
+    {
+      "ticker": "MAA",
+      "ytd": -11.44
+    },
+    {
+      "ticker": "MRNA",
+      "ytd": 697.02
+    },
+    {
+      "ticker": "MDLZ",
+      "ytd": 27.11
+    },
+    {
+      "ticker": "MPWR",
+      "ytd": 56.51
+    },
+    {
+      "ticker": "MNST",
+      "ytd": 14.92
+    },
+    {
+      "ticker": "MCO",
+      "ytd": -2.09
+    },
+    {
+      "ticker": "MS",
+      "ytd": -2.33
+    },
+    {
+      "ticker": "MOS",
+      "ytd": -10.16
+    },
+    {
+      "ticker": "MSI",
+      "ytd": 49.69
+    },
+    {
+      "ticker": "MSCI",
+      "ytd": 17.76
+    },
+    {
+      "ticker": "NDAQ",
+      "ytd": 16.61
+    },
+    {
+      "ticker": "NTAP",
+      "ytd": 66.26
+    },
+    {
+      "ticker": "NFLX",
+      "ytd": -34.3
+    },
+    {
+      "ticker": "NEM",
+      "ytd": 10.5
+    },
+    {
+      "ticker": "NWSA",
+      "ytd": -0.63
+    },
+    {
+      "ticker": "NWS",
+      "ytd": -2.24
+    },
+    {
+      "ticker": "NEE",
+      "ytd": 11.21
+    },
+    {
+      "ticker": "NKE",
+      "ytd": -40.82
+    },
+    {
+      "ticker": "NI",
+      "ytd": 9.14
+    },
+    {
+      "ticker": "NDSN",
+      "ytd": 41.73
+    },
+    {
+      "ticker": "NSC",
+      "ytd": 19.49
+    },
+    {
+      "ticker": "NTRS",
+      "ytd": 24.16
+    },
+    {
+      "ticker": "NOC",
+      "ytd": 1.66
+    },
+    {
+      "ticker": "NCLH",
+      "ytd": -15.98
+    },
+    {
+      "ticker": "NRG",
+      "ytd": -37.16
+    },
+    {
+      "ticker": "NUE",
+      "ytd": 56.48
+    },
+    {
+      "ticker": "NVDA",
+      "ytd": -19.96
+    },
+    {
+      "ticker": "NVR",
+      "ytd": -22.42
+    },
+    {
+      "ticker": "NXPI",
+      "ytd": 31.32
+    },
+    {
+      "ticker": "ORLY",
+      "ytd": 0.56
+    },
+    {
+      "ticker": "OXY",
+      "ytd": 31.6
+    },
+    {
+      "ticker": "OKTA",
+      "ytd": 177.58
+    },
+    {
+      "ticker": "ODFL",
+      "ytd": 17.16
+    },
+    {
+      "ticker": "OMC",
+      "ytd": 17.01
+    },
+    {
+      "ticker": "ON",
+      "ytd": 26.19
+    },
+    {
+      "ticker": "OKE",
+      "ytd": 27.97
+    },
+    {
       "ticker": "ORCL",
-      "ytd": -44.51
+      "ytd": -44.24
     },
     {
       "ticker": "OTIS",
-      "ytd": -8.63
+      "ytd": -9.22
     },
     {
       "ticker": "PCAR",
-      "ytd": 1.14
+      "ytd": 2.58
     },
     {
       "ticker": "PKG",
-      "ytd": 19.33
+      "ytd": 18.68
     },
     {
       "ticker": "PLTR",
-      "ytd": 9.16
+      "ytd": 8.29
     },
     {
       "ticker": "PANW",
-      "ytd": 123.31
+      "ytd": 157.52
     },
     {
       "ticker": "PH",
-      "ytd": 8.12
+      "ytd": 8.34
     },
     {
       "ticker": "PAYX",
-      "ytd": 11.53
+      "ytd": 10.9
     },
     {
       "ticker": "PYPL",
-      "ytd": 4.68
+      "ytd": 0.69
     },
     {
       "ticker": "PNR",
-      "ytd": -32.18
+      "ytd": -31.88
     },
     {
       "ticker": "PEP",
-      "ytd": 3.53
+      "ytd": 1.07
     },
     {
       "ticker": "PFE",
-      "ytd": 21.21
-    },
-    {
-      "ticker": "PCG",
-      "ytd": -9.09
-    },
-    {
-      "ticker": "PM",
-      "ytd": 18.97
-    },
-    {
-      "ticker": "PSX",
-      "ytd": 98.35
-    },
-    {
-      "ticker": "PNW",
-      "ytd": 22.05
-    },
-    {
-      "ticker": "PNC",
-      "ytd": 7.62
-    },
-    {
-      "ticker": "PPG",
-      "ytd": 21.69
-    },
-    {
-      "ticker": "PPL",
-      "ytd": 4.36
-    },
-    {
-      "ticker": "PFG",
-      "ytd": 25.77
-    },
-    {
-      "ticker": "PG",
-      "ytd": 26.28
-    },
-    {
-      "ticker": "PGR",
-      "ytd": 8.28
-    },
-    {
-      "ticker": "PLD",
-      "ytd": 1.48
-    },
-    {
-      "ticker": "PRU",
-      "ytd": 12.01
-    },
-    {
-      "ticker": "PTC",
-      "ytd": 15.47
-    },
-    {
-      "ticker": "PEG",
-      "ytd": -2.66
-    },
-    {
-      "ticker": "PSA",
-      "ytd": 32.55
-    },
-    {
-      "ticker": "PHM",
-      "ytd": 7.08
-    },
-    {
-      "ticker": "Q",
-      "ytd": 40.95
-    },
-    {
-      "ticker": "QCOM",
-      "ytd": -1.36
-    },
-    {
-      "ticker": "PWR",
-      "ytd": 55.02
-    },
-    {
-      "ticker": "DGX",
-      "ytd": 57.69
-    },
-    {
-      "ticker": "RL",
-      "ytd": 13.71
-    },
-    {
-      "ticker": "RJF",
-      "ytd": 0.73
-    },
-    {
-      "ticker": "RDDT",
-      "ytd": -59.75
-    },
-    {
-      "ticker": "O",
-      "ytd": 8.65
-    },
-    {
-      "ticker": "REG",
-      "ytd": 13.08
-    },
-    {
-      "ticker": "REGN",
-      "ytd": 30.16
-    },
-    {
-      "ticker": "RF",
-      "ytd": 3.04
-    },
-    {
-      "ticker": "RSG",
       "ytd": 20.0
     },
     {
-      "ticker": "RMD",
-      "ytd": -2.72
+      "ticker": "PCG",
+      "ytd": -9.12
     },
     {
-      "ticker": "RVTY",
-      "ytd": 60.41
+      "ticker": "PM",
+      "ytd": 20.36
     },
     {
-      "ticker": "HOOD",
-      "ytd": -34.53
+      "ticker": "PSX",
+      "ytd": 97.45
     },
     {
-      "ticker": "ROK",
-      "ytd": 2.82
+      "ticker": "PNW",
+      "ytd": 23.16
     },
     {
-      "ticker": "ROL",
-      "ytd": -34.24
+      "ticker": "PNC",
+      "ytd": 4.72
     },
     {
-      "ticker": "ROP",
-      "ytd": 13.43
+      "ticker": "PPG",
+      "ytd": 22.16
     },
     {
-      "ticker": "ROST",
-      "ytd": 15.47
+      "ticker": "PPL",
+      "ytd": 4.24
     },
     {
-      "ticker": "RCL",
-      "ytd": 18.81
+      "ticker": "PFG",
+      "ytd": 26.41
     },
     {
-      "ticker": "RTX",
-      "ytd": 10.08
+      "ticker": "PG",
+      "ytd": 27.11
     },
     {
-      "ticker": "SPGI",
-      "ytd": -2.57
+      "ticker": "PGR",
+      "ytd": 7.82
     },
     {
-      "ticker": "CRM",
-      "ytd": -23.74
+      "ticker": "PLD",
+      "ytd": 1.46
     },
     {
-      "ticker": "SNDK",
-      "ytd": 158.9
+      "ticker": "PRU",
+      "ytd": 10.24
     },
     {
-      "ticker": "SBAC",
-      "ytd": -5.96
+      "ticker": "PTC",
+      "ytd": 15.58
     },
     {
-      "ticker": "SLB",
-      "ytd": 24.59
+      "ticker": "PEG",
+      "ytd": -2.7
     },
     {
-      "ticker": "STX",
-      "ytd": 108.63
+      "ticker": "PSA",
+      "ytd": 33.5
     },
     {
-      "ticker": "SRE",
-      "ytd": -7.22
+      "ticker": "PHM",
+      "ytd": 7.33
     },
     {
-      "ticker": "NOW",
-      "ytd": -39.15
+      "ticker": "Q",
+      "ytd": 43.56
     },
     {
-      "ticker": "SHW",
-      "ytd": 10.68
+      "ticker": "QCOM",
+      "ytd": -0.76
     },
     {
-      "ticker": "SPG",
-      "ytd": 30.65
+      "ticker": "PWR",
+      "ytd": 54.8
     },
     {
-      "ticker": "SKYD",
-      "ytd": -50.27
+      "ticker": "DGX",
+      "ytd": 54.78
     },
     {
-      "ticker": "SWKS",
-      "ytd": 20.22
+      "ticker": "RL",
+      "ytd": 12.49
     },
     {
-      "ticker": "SJM",
-      "ytd": 42.44
+      "ticker": "RJF",
+      "ytd": 0.15
     },
     {
-      "ticker": "SW",
-      "ytd": 8.55
+      "ticker": "RDDT",
+      "ytd": -59.66
     },
     {
-      "ticker": "SNA",
-      "ytd": 4.97
+      "ticker": "O",
+      "ytd": 9.2
     },
     {
-      "ticker": "SOLV",
-      "ytd": 7.71
+      "ticker": "REG",
+      "ytd": 13.7
     },
     {
-      "ticker": "SO",
-      "ytd": 13.22
+      "ticker": "REGN",
+      "ytd": 29.62
     },
     {
-      "ticker": "LUV",
-      "ytd": 13.44
+      "ticker": "RF",
+      "ytd": 0.08
     },
     {
-      "ticker": "SWK",
-      "ytd": 53.07
-    },
-    {
-      "ticker": "SBUX",
-      "ytd": 35.6
-    },
-    {
-      "ticker": "STT",
-      "ytd": 31.36
-    },
-    {
-      "ticker": "STLD",
-      "ytd": 27.16
-    },
-    {
-      "ticker": "STE",
-      "ytd": 4.88
-    },
-    {
-      "ticker": "SYK",
-      "ytd": -8.07
-    },
-    {
-      "ticker": "SMCI",
-      "ytd": -16.86
-    },
-    {
-      "ticker": "SYF",
-      "ytd": -18.15
-    },
-    {
-      "ticker": "SNPS",
-      "ytd": -11.2
-    },
-    {
-      "ticker": "SYY",
-      "ytd": 15.14
-    },
-    {
-      "ticker": "TMUS",
-      "ytd": -11.55
-    },
-    {
-      "ticker": "TROW",
-      "ytd": 4.69
-    },
-    {
-      "ticker": "TTWO",
-      "ytd": -3.95
-    },
-    {
-      "ticker": "TPR",
-      "ytd": 3.53
-    },
-    {
-      "ticker": "TRGP",
-      "ytd": 69.14
-    },
-    {
-      "ticker": "TGT",
-      "ytd": 77.67
-    },
-    {
-      "ticker": "TEL",
-      "ytd": -4.05
-    },
-    {
-      "ticker": "TDY",
-      "ytd": 29.05
-    },
-    {
-      "ticker": "TER",
+      "ticker": "RSG",
       "ytd": 18.66
     },
     {
+      "ticker": "RMD",
+      "ytd": -2.95
+    },
+    {
+      "ticker": "RVTY",
+      "ytd": 59.19
+    },
+    {
+      "ticker": "HOOD",
+      "ytd": -36.46
+    },
+    {
+      "ticker": "ROK",
+      "ytd": 3.46
+    },
+    {
+      "ticker": "ROL",
+      "ytd": -36.5
+    },
+    {
+      "ticker": "ROP",
+      "ytd": 12.58
+    },
+    {
+      "ticker": "ROST",
+      "ytd": 13.85
+    },
+    {
+      "ticker": "RCL",
+      "ytd": 19.54
+    },
+    {
+      "ticker": "RTX",
+      "ytd": 11.35
+    },
+    {
+      "ticker": "SPGI",
+      "ytd": -4.08
+    },
+    {
+      "ticker": "CRM",
+      "ytd": -27.4
+    },
+    {
+      "ticker": "SNDK",
+      "ytd": 193.91
+    },
+    {
+      "ticker": "SBAC",
+      "ytd": -7.33
+    },
+    {
+      "ticker": "SLB",
+      "ytd": 25.01
+    },
+    {
+      "ticker": "STX",
+      "ytd": 102.96
+    },
+    {
+      "ticker": "SRE",
+      "ytd": -6.74
+    },
+    {
+      "ticker": "NOW",
+      "ytd": -40.49
+    },
+    {
+      "ticker": "SHW",
+      "ytd": 11.01
+    },
+    {
+      "ticker": "SPG",
+      "ytd": 29.53
+    },
+    {
+      "ticker": "SKYD",
+      "ytd": -50.88
+    },
+    {
+      "ticker": "SWKS",
+      "ytd": 29.88
+    },
+    {
+      "ticker": "SJM",
+      "ytd": 42.64
+    },
+    {
+      "ticker": "SW",
+      "ytd": 10.76
+    },
+    {
+      "ticker": "SNA",
+      "ytd": 4.73
+    },
+    {
+      "ticker": "SOLV",
+      "ytd": 8.2
+    },
+    {
+      "ticker": "SO",
+      "ytd": 13.93
+    },
+    {
+      "ticker": "LUV",
+      "ytd": 15.65
+    },
+    {
+      "ticker": "SWK",
+      "ytd": 48.55
+    },
+    {
+      "ticker": "SBUX",
+      "ytd": 33.43
+    },
+    {
+      "ticker": "STT",
+      "ytd": 29.42
+    },
+    {
+      "ticker": "STLD",
+      "ytd": 28.84
+    },
+    {
+      "ticker": "STE",
+      "ytd": 3.53
+    },
+    {
+      "ticker": "SYK",
+      "ytd": -9.15
+    },
+    {
+      "ticker": "SMCI",
+      "ytd": -16.25
+    },
+    {
+      "ticker": "SYF",
+      "ytd": -20.04
+    },
+    {
+      "ticker": "SNPS",
+      "ytd": -11.34
+    },
+    {
+      "ticker": "SYY",
+      "ytd": 15.56
+    },
+    {
+      "ticker": "TMUS",
+      "ytd": -13.5
+    },
+    {
+      "ticker": "TROW",
+      "ytd": 3.9
+    },
+    {
+      "ticker": "TTWO",
+      "ytd": -8.9
+    },
+    {
+      "ticker": "TPR",
+      "ytd": 3.18
+    },
+    {
+      "ticker": "TRGP",
+      "ytd": 65.34
+    },
+    {
+      "ticker": "TGT",
+      "ytd": 81.15
+    },
+    {
+      "ticker": "TEL",
+      "ytd": -5.85
+    },
+    {
+      "ticker": "TDY",
+      "ytd": 31.81
+    },
+    {
+      "ticker": "TER",
+      "ytd": 23.04
+    },
+    {
       "ticker": "TSLA",
-      "ytd": -3.09
+      "ytd": -3.04
     },
     {
       "ticker": "TXN",
-      "ytd": 65.97
+      "ytd": 69.59
     },
     {
       "ticker": "TPL",
-      "ytd": -7.23
+      "ytd": -7.5
     },
     {
       "ticker": "TXT",
@@ -2169,349 +2169,349 @@
     },
     {
       "ticker": "TMO",
-      "ytd": 18.81
+      "ytd": 17.54
     },
     {
       "ticker": "TJX",
-      "ytd": -10.82
+      "ytd": -9.71
     },
     {
       "ticker": "TKO",
-      "ytd": -0.23
+      "ytd": -0.25
     },
     {
       "ticker": "TSCO",
-      "ytd": -23.67
+      "ytd": -23.8
     },
     {
       "ticker": "TT",
-      "ytd": 7.44
+      "ytd": 9.69
     },
     {
       "ticker": "TDG",
-      "ytd": -11.27
+      "ytd": -10.26
     },
     {
       "ticker": "TRV",
-      "ytd": 43.95
+      "ytd": 42.61
     },
     {
       "ticker": "TRMB",
-      "ytd": -29.11
+      "ytd": -30.44
     },
     {
       "ticker": "TFC",
-      "ytd": -0.24
+      "ytd": -2.82
     },
     {
       "ticker": "TWLO",
-      "ytd": 39.29
+      "ytd": 38.97
     },
     {
       "ticker": "TYL",
-      "ytd": -3.62
+      "ytd": -4.09
     },
     {
       "ticker": "TSN",
-      "ytd": 11.68
+      "ytd": 11.74
     },
     {
       "ticker": "USB",
-      "ytd": 12.04
+      "ytd": 8.59
     },
     {
       "ticker": "UBER",
-      "ytd": -20.23
+      "ytd": -21.14
     },
     {
       "ticker": "UDR",
-      "ytd": 4.01
+      "ytd": 5.58
     },
     {
       "ticker": "ULTA",
-      "ytd": 4.66
+      "ytd": 2.65
     },
     {
       "ticker": "UNP",
-      "ytd": 32.64
+      "ytd": 32.18
     },
     {
       "ticker": "UAL",
-      "ytd": -4.98
+      "ytd": -3.59
     },
     {
       "ticker": "UPS",
-      "ytd": 23.36
+      "ytd": 25.35
     },
     {
       "ticker": "URI",
-      "ytd": 32.56
+      "ytd": 39.41
     },
     {
       "ticker": "UNH",
-      "ytd": 7.97
+      "ytd": 10.03
     },
     {
       "ticker": "UHS",
-      "ytd": -19.56
+      "ytd": -19.72
     },
     {
       "ticker": "VLO",
-      "ytd": 117.21
+      "ytd": 119.87
     },
     {
       "ticker": "VEEV",
-      "ytd": 23.4
+      "ytd": 21.86
     },
     {
       "ticker": "VTR",
-      "ytd": 16.12
+      "ytd": 17.06
     },
     {
       "ticker": "VLTO",
-      "ytd": 21.63
+      "ytd": 22.09
     },
     {
       "ticker": "VRSN",
-      "ytd": 41.94
+      "ytd": 37.41
     },
     {
       "ticker": "VRSK",
-      "ytd": -6.12
+      "ytd": -10.27
     },
     {
       "ticker": "VZ",
-      "ytd": 25.0
+      "ytd": 24.84
     },
     {
       "ticker": "VRTX",
-      "ytd": 17.61
+      "ytd": 17.83
     },
     {
       "ticker": "VRT",
-      "ytd": 14.24
+      "ytd": 17.19
     },
     {
       "ticker": "VTRS",
-      "ytd": 64.52
+      "ytd": 64.23
     },
     {
       "ticker": "VICI",
-      "ytd": -8.48
+      "ytd": -8.61
     },
     {
       "ticker": "V",
-      "ytd": 25.69
+      "ytd": 25.18
     },
     {
       "ticker": "VST",
-      "ytd": -17.98
+      "ytd": -18.71
     },
     {
       "ticker": "VMRK",
-      "ytd": 8.1
+      "ytd": 9.17
     },
     {
       "ticker": "VMC",
-      "ytd": -1.56
+      "ytd": -0.13
     },
     {
       "ticker": "VYLR",
-      "ytd": 2.08
+      "ytd": 4.97
     },
     {
       "ticker": "WRB",
-      "ytd": 12.87
+      "ytd": 11.78
     },
     {
       "ticker": "GWW",
-      "ytd": 45.52
+      "ytd": 45.45
     },
     {
       "ticker": "WAB",
-      "ytd": 40.39
+      "ytd": 40.25
     },
     {
       "ticker": "WMT",
-      "ytd": 14.32
+      "ytd": 12.49
     },
     {
       "ticker": "DIS",
-      "ytd": 17.98
+      "ytd": 17.07
     },
     {
       "ticker": "WM",
-      "ytd": 13.68
+      "ytd": 12.28
     },
     {
       "ticker": "WAT",
-      "ytd": 26.63
+      "ytd": 26.75
     },
     {
       "ticker": "WEC",
-      "ytd": 15.38
+      "ytd": 15.93
     },
     {
       "ticker": "WFC",
-      "ytd": -11.14
+      "ytd": -12.94
     },
     {
       "ticker": "WELL",
-      "ytd": 32.94
+      "ytd": 36.04
     },
     {
       "ticker": "WST",
-      "ytd": 34.38
+      "ytd": 32.72
     },
     {
       "ticker": "WDC",
-      "ytd": 78.69
+      "ytd": 75.88
     },
     {
       "ticker": "WY",
-      "ytd": -10.3
+      "ytd": -10.4
     },
     {
       "ticker": "WSM",
-      "ytd": 5.05
+      "ytd": 4.11
     },
     {
       "ticker": "WMB",
-      "ytd": 22.37
+      "ytd": 24.0
     },
     {
       "ticker": "WTW",
-      "ytd": 9.9
+      "ytd": 9.39
     },
     {
       "ticker": "WDAY",
-      "ytd": -14.82
+      "ytd": -17.12
     },
     {
       "ticker": "WYNN",
-      "ytd": -32.13
+      "ytd": -32.5
     },
     {
       "ticker": "XEL",
-      "ytd": 12.57
+      "ytd": 12.91
     },
     {
       "ticker": "XYL",
-      "ytd": -26.97
+      "ytd": -25.83
     },
     {
       "ticker": "YUM",
-      "ytd": 12.11
+      "ytd": 13.05
     },
     {
       "ticker": "ZBRA",
-      "ytd": 34.24
+      "ytd": 32.46
     },
     {
       "ticker": "ZBH",
-      "ytd": 18.39
+      "ytd": 18.8
     },
     {
       "ticker": "ZTS",
-      "ytd": -35.93
+      "ytd": -36.18
     }
   ],
   "SP500_IT": [
     {
       "ticker": "ACN",
-      "ytd": -8.04
+      "ytd": -1.18
     },
     {
       "ticker": "ADBE",
-      "ytd": -33.33
+      "ytd": -34.65
     },
     {
       "ticker": "AMD",
-      "ytd": 106.88
+      "ytd": 119.46
     },
     {
       "ticker": "AKAM",
-      "ytd": 11.22
+      "ytd": 19.2
     },
     {
       "ticker": "APH",
-      "ytd": 19.7
+      "ytd": 18.09
     },
     {
       "ticker": "ADI",
-      "ytd": 33.21
+      "ytd": 34.86
     },
     {
       "ticker": "AAPL",
-      "ytd": 30.02
+      "ytd": 28.43
     },
     {
       "ticker": "AMAT",
-      "ytd": 25.89
+      "ytd": 28.62
     },
     {
       "ticker": "ANET",
-      "ytd": 48.54
+      "ytd": 50.56
     },
     {
       "ticker": "ADSK",
-      "ytd": -11.58
+      "ytd": -17.31
     },
     {
       "ticker": "AVGO",
-      "ytd": -0.75
+      "ytd": -0.47
     },
     {
       "ticker": "CDNS",
-      "ytd": -1.3
+      "ytd": -1.35
     },
     {
       "ticker": "CDW",
-      "ytd": 32.21
+      "ytd": 38.81
     },
     {
       "ticker": "CIEN",
-      "ytd": 19.71
+      "ytd": 19.24
     },
     {
       "ticker": "CSCO",
-      "ytd": 35.43
+      "ytd": 45.3
     },
     {
       "ticker": "CTSH",
-      "ytd": -19.95
+      "ytd": -18.54
     },
     {
       "ticker": "COHR",
-      "ytd": 34.24
+      "ytd": 38.96
     },
     {
       "ticker": "GLW",
-      "ytd": 29.64
+      "ytd": 32.95
     },
     {
       "ticker": "CRWD",
-      "ytd": 105.05
+      "ytd": 139.53
     },
     {
       "ticker": "DDOG",
-      "ytd": 37.22
+      "ytd": 42.43
     },
     {
       "ticker": "DELL",
-      "ytd": 181.66
+      "ytd": 197.45
     },
     {
       "ticker": "P",
-      "ytd": 60.67
+      "ytd": 72.9
     },
     {
       "ticker": "FFIV",
-      "ytd": 29.47
+      "ytd": 52.71
     },
     {
       "ticker": "FICO",
-      "ytd": -57.62
+      "ytd": -59.64
     },
     {
       "ticker": "FSLR",
@@ -2519,543 +2519,543 @@
     },
     {
       "ticker": "FLEX",
-      "ytd": 25.31
+      "ytd": 25.85
     },
     {
       "ticker": "FTNT",
-      "ytd": 86.56
+      "ytd": 111.33
     },
     {
       "ticker": "IT",
-      "ytd": -21.51
+      "ytd": -21.95
     },
     {
       "ticker": "GEN",
-      "ytd": 22.85
+      "ytd": 22.47
     },
     {
       "ticker": "GDDY",
-      "ytd": -13.23
+      "ytd": -17.19
     },
     {
       "ticker": "HPE",
-      "ytd": 92.05
+      "ytd": 101.01
     },
     {
       "ticker": "HPQ",
-      "ytd": 46.33
+      "ytd": 48.09
     },
     {
       "ticker": "IBM",
-      "ytd": -10.98
+      "ytd": -3.19
     },
     {
       "ticker": "INTC",
-      "ytd": 55.4
+      "ytd": 60.13
     },
     {
       "ticker": "INTU",
-      "ytd": -55.98
+      "ytd": -56.1
     },
     {
       "ticker": "JBL",
-      "ytd": 7.42
+      "ytd": 7.34
     },
     {
       "ticker": "KEYS",
-      "ytd": 45.4
+      "ytd": 46.68
     },
     {
       "ticker": "KLAC",
-      "ytd": 18.11
+      "ytd": 21.7
     },
     {
       "ticker": "LRCX",
-      "ytd": 9.78
+      "ytd": 14.51
     },
     {
       "ticker": "LITE",
-      "ytd": 52.56
+      "ytd": 58.67
     },
     {
       "ticker": "MRVL",
-      "ytd": 72.15
+      "ytd": 80.92
     },
     {
       "ticker": "MCHP",
-      "ytd": -1.43
+      "ytd": 5.39
     },
     {
       "ticker": "MU",
-      "ytd": 133.29
+      "ytd": 141.47
     },
     {
       "ticker": "MSFT",
-      "ytd": 1.19
+      "ytd": -0.41
     },
     {
       "ticker": "MPWR",
-      "ytd": 49.28
+      "ytd": 56.51
     },
     {
       "ticker": "MSI",
-      "ytd": 47.06
+      "ytd": 49.69
     },
     {
       "ticker": "NTAP",
-      "ytd": 58.91
+      "ytd": 66.26
     },
     {
       "ticker": "NVDA",
-      "ytd": -19.19
+      "ytd": -19.96
     },
     {
       "ticker": "NXPI",
-      "ytd": 22.98
+      "ytd": 31.32
     },
     {
       "ticker": "OKTA",
-      "ytd": 155.38
+      "ytd": 177.58
     },
     {
       "ticker": "ON",
-      "ytd": 24.99
+      "ytd": 26.19
     },
     {
       "ticker": "ORCL",
-      "ytd": -44.52
+      "ytd": -44.24
     },
     {
       "ticker": "PLTR",
-      "ytd": 9.18
+      "ytd": 8.29
     },
     {
       "ticker": "PANW",
-      "ytd": 123.31
+      "ytd": 157.52
     },
     {
       "ticker": "PTC",
-      "ytd": 15.48
+      "ytd": 15.58
     },
     {
       "ticker": "Q",
-      "ytd": 40.95
+      "ytd": 43.56
     },
     {
       "ticker": "QCOM",
-      "ytd": -1.34
+      "ytd": -0.76
     },
     {
       "ticker": "ROP",
-      "ytd": 13.43
+      "ytd": 12.58
     },
     {
       "ticker": "CRM",
-      "ytd": -23.77
+      "ytd": -27.4
     },
     {
       "ticker": "SNDK",
-      "ytd": 158.9
+      "ytd": 193.91
     },
     {
       "ticker": "STX",
-      "ytd": 108.63
+      "ytd": 102.96
     },
     {
       "ticker": "NOW",
-      "ytd": -39.16
+      "ytd": -40.49
     },
     {
       "ticker": "SWKS",
-      "ytd": 20.33
+      "ytd": 29.88
     },
     {
       "ticker": "SMCI",
-      "ytd": -16.83
+      "ytd": -16.25
     },
     {
       "ticker": "SNPS",
-      "ytd": -11.2
+      "ytd": -11.34
     },
     {
       "ticker": "TEL",
-      "ytd": -4.05
+      "ytd": -5.85
     },
     {
       "ticker": "TDY",
-      "ytd": 29.05
+      "ytd": 31.81
     },
     {
       "ticker": "TER",
-      "ytd": 18.66
+      "ytd": 23.04
     },
     {
       "ticker": "TXN",
-      "ytd": 65.97
+      "ytd": 69.59
     },
     {
       "ticker": "TRMB",
-      "ytd": -29.11
+      "ytd": -30.44
     },
     {
       "ticker": "TWLO",
-      "ytd": 39.29
+      "ytd": 38.97
     },
     {
       "ticker": "TYL",
-      "ytd": -3.62
+      "ytd": -4.09
     },
     {
       "ticker": "VRSN",
-      "ytd": 41.94
+      "ytd": 37.41
     },
     {
       "ticker": "WDC",
-      "ytd": 78.75
+      "ytd": 75.88
     },
     {
       "ticker": "WDAY",
-      "ytd": -14.95
+      "ytd": -17.12
     },
     {
       "ticker": "ZBRA",
-      "ytd": 34.24
+      "ytd": 32.46
     }
   ],
   "SP500_FIN": [
     {
       "ticker": "AFL",
-      "ytd": 16.1
+      "ytd": 14.33
     },
     {
       "ticker": "ALL",
-      "ytd": 32.3
+      "ytd": 31.37
     },
     {
       "ticker": "AXP",
-      "ytd": -12.94
+      "ytd": -15.25
     },
     {
       "ticker": "AIG",
-      "ytd": -1.42
+      "ytd": -3.77
     },
     {
       "ticker": "AMP",
-      "ytd": 4.37
+      "ytd": 2.4
     },
     {
       "ticker": "AON",
-      "ytd": -0.27
+      "ytd": -2.0
     },
     {
       "ticker": "APO",
-      "ytd": -14.09
+      "ytd": -13.75
     },
     {
       "ticker": "ACGL",
-      "ytd": 13.3
+      "ytd": 11.19
     },
     {
       "ticker": "ARES",
-      "ytd": -14.39
+      "ytd": -12.83
     },
     {
       "ticker": "AJG",
-      "ytd": 13.18
+      "ytd": 13.42
     },
     {
       "ticker": "AIZ",
-      "ytd": 33.76
+      "ytd": 32.72
     },
     {
       "ticker": "BAC",
-      "ytd": -10.99
+      "ytd": -13.76
     },
     {
       "ticker": "BRK-B",
-      "ytd": 15.44
+      "ytd": 15.62
     },
     {
       "ticker": "BLK",
-      "ytd": 10.22
+      "ytd": 8.51
     },
     {
       "ticker": "BX",
-      "ytd": -19.37
+      "ytd": -18.66
     },
     {
       "ticker": "XYZ",
-      "ytd": 24.73
+      "ytd": 19.91
     },
     {
       "ticker": "BNY",
-      "ytd": 31.77
+      "ytd": 28.68
     },
     {
       "ticker": "BRO",
-      "ytd": -1.56
+      "ytd": -1.6
     },
     {
       "ticker": "COF",
-      "ytd": -24.28
+      "ytd": -26.47
     },
     {
       "ticker": "CBOE",
-      "ytd": 51.57
+      "ytd": 50.48
     },
     {
       "ticker": "SCHW",
-      "ytd": -6.55
+      "ytd": -9.67
     },
     {
       "ticker": "CB",
-      "ytd": 22.62
+      "ytd": 21.68
     },
     {
       "ticker": "CINF",
-      "ytd": 19.54
+      "ytd": 17.52
     },
     {
       "ticker": "C",
-      "ytd": 2.88
+      "ytd": 1.14
     },
     {
       "ticker": "CFG",
-      "ytd": 7.14
+      "ytd": 3.94
     },
     {
       "ticker": "CME",
-      "ytd": 24.19
+      "ytd": 21.58
     },
     {
       "ticker": "COIN",
-      "ytd": -54.09
+      "ytd": -58.83
     },
     {
       "ticker": "CPAY",
-      "ytd": 53.5
+      "ytd": 54.21
     },
     {
       "ticker": "ERIE",
-      "ytd": 2.27
+      "ytd": 1.33
     },
     {
       "ticker": "EG",
-      "ytd": 30.07
+      "ytd": 26.93
     },
     {
       "ticker": "FDS",
-      "ytd": 17.21
+      "ytd": 15.78
     },
     {
       "ticker": "FIS",
-      "ytd": -57.8
+      "ytd": -58.91
     },
     {
       "ticker": "FITB",
-      "ytd": 9.5
+      "ytd": 6.89
     },
     {
       "ticker": "FISV",
-      "ytd": -12.45
+      "ytd": -15.93
     },
     {
       "ticker": "BEN",
-      "ytd": 52.66
+      "ytd": 50.94
     },
     {
       "ticker": "GPN",
-      "ytd": 28.83
+      "ytd": 27.82
     },
     {
       "ticker": "GL",
-      "ytd": 11.48
+      "ytd": 12.2
     },
     {
       "ticker": "GS",
-      "ytd": -5.51
+      "ytd": -5.95
     },
     {
       "ticker": "HIG",
-      "ytd": 1.5
+      "ytd": -0.35
     },
     {
       "ticker": "HBAN",
-      "ytd": -13.26
+      "ytd": -15.55
     },
     {
       "ticker": "IBKR",
-      "ytd": 15.47
+      "ytd": 15.32
     },
     {
       "ticker": "ICE",
-      "ytd": 14.07
+      "ytd": 11.56
     },
     {
       "ticker": "IVZ",
-      "ytd": 12.56
+      "ytd": 12.31
     },
     {
       "ticker": "JKHY",
-      "ytd": 1.71
+      "ytd": -2.05
     },
     {
       "ticker": "JPM",
-      "ytd": 2.24
+      "ytd": 0.49
     },
     {
       "ticker": "KEY",
-      "ytd": -0.69
+      "ytd": -3.47
     },
     {
       "ticker": "KKR",
-      "ytd": -24.11
+      "ytd": -24.35
     },
     {
       "ticker": "L",
-      "ytd": 4.42
+      "ytd": 3.55
     },
     {
       "ticker": "MTB",
-      "ytd": 7.37
+      "ytd": 5.1
     },
     {
       "ticker": "MRSH",
-      "ytd": 19.75
+      "ytd": 19.55
     },
     {
       "ticker": "MA",
-      "ytd": 20.49
+      "ytd": 19.18
     },
     {
       "ticker": "MET",
-      "ytd": 29.47
+      "ytd": 27.22
     },
     {
       "ticker": "MCO",
-      "ytd": -1.52
+      "ytd": -2.09
     },
     {
       "ticker": "MS",
-      "ytd": -0.81
+      "ytd": -2.33
     },
     {
       "ticker": "MSCI",
-      "ytd": 19.48
+      "ytd": 17.76
     },
     {
       "ticker": "NDAQ",
-      "ytd": 18.4
+      "ytd": 16.61
     },
     {
       "ticker": "NTRS",
-      "ytd": 26.38
+      "ytd": 24.16
     },
     {
       "ticker": "PYPL",
-      "ytd": 4.66
+      "ytd": 0.69
     },
     {
       "ticker": "PNC",
-      "ytd": 7.62
+      "ytd": 4.72
     },
     {
       "ticker": "PFG",
-      "ytd": 25.77
+      "ytd": 26.41
     },
     {
       "ticker": "PGR",
-      "ytd": 8.28
+      "ytd": 7.82
     },
     {
       "ticker": "PRU",
-      "ytd": 12.01
+      "ytd": 10.24
     },
     {
       "ticker": "RJF",
-      "ytd": 0.71
+      "ytd": 0.15
     },
     {
       "ticker": "RF",
-      "ytd": 3.07
+      "ytd": 0.08
     },
     {
       "ticker": "HOOD",
-      "ytd": -34.53
+      "ytd": -36.46
     },
     {
       "ticker": "SPGI",
-      "ytd": -2.57
+      "ytd": -4.08
     },
     {
       "ticker": "STT",
-      "ytd": 31.36
+      "ytd": 29.42
     },
     {
       "ticker": "SYF",
-      "ytd": -18.1
+      "ytd": -20.04
     },
     {
       "ticker": "TROW",
-      "ytd": 4.69
+      "ytd": 3.9
     },
     {
       "ticker": "TRV",
-      "ytd": 43.95
+      "ytd": 42.61
     },
     {
       "ticker": "TFC",
-      "ytd": -0.24
+      "ytd": -2.82
     },
     {
       "ticker": "USB",
-      "ytd": 12.04
+      "ytd": 8.59
     },
     {
       "ticker": "V",
-      "ytd": 25.72
+      "ytd": 25.18
     },
     {
       "ticker": "WRB",
-      "ytd": 12.87
+      "ytd": 11.78
     },
     {
       "ticker": "WFC",
-      "ytd": -11.13
+      "ytd": -12.94
     },
     {
       "ticker": "WTW",
-      "ytd": 9.9
+      "ytd": 9.39
     }
   ],
   "SP500_HEALTH": [
     {
       "ticker": "ABT",
-      "ytd": -11.92
+      "ytd": -15.74
     },
     {
       "ticker": "ABBV",
-      "ytd": 28.24
+      "ytd": 28.28
     },
     {
       "ticker": "A",
-      "ytd": 35.09
+      "ytd": 32.72
     },
     {
       "ticker": "ALGN",
-      "ytd": 0.97
+      "ytd": -0.72
     },
     {
       "ticker": "AMGN",
-      "ytd": 50.84
+      "ytd": 49.59
     },
     {
       "ticker": "BAX",
-      "ytd": 33.16
+      "ytd": 33.52
     },
     {
       "ticker": "BDX",
-      "ytd": 43.23
+      "ytd": 43.1
     },
     {
       "ticker": "TECH",
@@ -3063,221 +3063,221 @@
     },
     {
       "ticker": "BIIB",
-      "ytd": 45.37
+      "ytd": 73.35
     },
     {
       "ticker": "BSX",
-      "ytd": -53.1
+      "ytd": -53.44
     },
     {
       "ticker": "BMY",
-      "ytd": 21.48
+      "ytd": 21.9
     },
     {
       "ticker": "CAH",
-      "ytd": 29.52
+      "ytd": 31.29
     },
     {
       "ticker": "COR",
-      "ytd": 4.83
+      "ytd": 4.75
     },
     {
       "ticker": "CNC",
-      "ytd": 52.86
+      "ytd": 55.36
     },
     {
       "ticker": "CRL",
-      "ytd": 79.36
+      "ytd": 77.62
     },
     {
       "ticker": "CI",
-      "ytd": -2.1
+      "ytd": -1.91
     },
     {
       "ticker": "COO",
-      "ytd": -26.74
+      "ytd": -28.76
     },
     {
       "ticker": "CVS",
-      "ytd": 6.47
+      "ytd": 9.73
     },
     {
       "ticker": "DHR",
-      "ytd": 0.29
+      "ytd": -0.28
     },
     {
       "ticker": "DVA",
-      "ytd": 40.99
+      "ytd": 42.17
     },
     {
       "ticker": "DXCM",
-      "ytd": 28.68
+      "ytd": 7.51
     },
     {
       "ticker": "EW",
-      "ytd": 23.24
+      "ytd": 23.0
     },
     {
       "ticker": "ELV",
-      "ytd": 8.57
+      "ytd": 10.98
     },
     {
       "ticker": "GEHC",
-      "ytd": 2.22
+      "ytd": 0.08
     },
     {
       "ticker": "GILD",
-      "ytd": 46.34
+      "ytd": 43.82
     },
     {
       "ticker": "HCA",
-      "ytd": -2.4
+      "ytd": -1.27
     },
     {
       "ticker": "HSIC",
-      "ytd": 9.32
+      "ytd": 9.28
     },
     {
       "ticker": "HUM",
-      "ytd": 63.12
+      "ytd": 64.81
     },
     {
       "ticker": "IDXX",
-      "ytd": 7.62
+      "ytd": 6.28
     },
     {
       "ticker": "ILMN",
-      "ytd": 62.72
+      "ytd": 62.03
     },
     {
       "ticker": "INCY",
-      "ytd": 16.2
+      "ytd": 15.72
     },
     {
       "ticker": "PODD",
-      "ytd": -51.73
+      "ytd": -53.3
     },
     {
       "ticker": "ISRG",
-      "ytd": -26.23
+      "ytd": -25.44
     },
     {
       "ticker": "IQV",
-      "ytd": 17.2
+      "ytd": 15.69
     },
     {
       "ticker": "JNJ",
-      "ytd": 31.89
+      "ytd": 30.2
     },
     {
       "ticker": "LH",
-      "ytd": 52.6
+      "ytd": 51.04
     },
     {
       "ticker": "LLY",
-      "ytd": 31.07
+      "ytd": 29.53
     },
     {
       "ticker": "MCK",
-      "ytd": 28.29
+      "ytd": 28.6
     },
     {
       "ticker": "MDT",
-      "ytd": 0.14
+      "ytd": -0.73
     },
     {
       "ticker": "MRK",
-      "ytd": 37.97
+      "ytd": 36.87
     },
     {
       "ticker": "MTD",
-      "ytd": 21.13
+      "ytd": 20.29
     },
     {
       "ticker": "MRNA",
-      "ytd": 718.86
+      "ytd": 697.02
     },
     {
       "ticker": "PFE",
-      "ytd": 21.21
+      "ytd": 20.0
     },
     {
       "ticker": "DGX",
-      "ytd": 57.69
+      "ytd": 54.78
     },
     {
       "ticker": "REGN",
-      "ytd": 30.12
+      "ytd": 29.62
     },
     {
       "ticker": "RMD",
-      "ytd": -2.72
+      "ytd": -2.95
     },
     {
       "ticker": "RVTY",
-      "ytd": 60.44
+      "ytd": 59.19
     },
     {
       "ticker": "SOLV",
-      "ytd": 7.72
+      "ytd": 8.2
     },
     {
       "ticker": "STE",
-      "ytd": 4.88
+      "ytd": 3.53
     },
     {
       "ticker": "SYK",
-      "ytd": -8.07
+      "ytd": -9.15
     },
     {
       "ticker": "TMO",
-      "ytd": 18.88
+      "ytd": 17.54
     },
     {
       "ticker": "UNH",
-      "ytd": 7.97
+      "ytd": 10.03
     },
     {
       "ticker": "UHS",
-      "ytd": -19.56
+      "ytd": -19.72
     },
     {
       "ticker": "VEEV",
-      "ytd": 23.4
+      "ytd": 21.86
     },
     {
       "ticker": "VRTX",
-      "ytd": 17.61
+      "ytd": 17.83
     },
     {
       "ticker": "VTRS",
-      "ytd": 64.52
+      "ytd": 64.23
     },
     {
       "ticker": "WAT",
-      "ytd": 26.63
+      "ytd": 26.75
     },
     {
       "ticker": "WST",
-      "ytd": 34.76
+      "ytd": 32.72
     },
     {
       "ticker": "ZBH",
-      "ytd": 18.42
+      "ytd": 18.8
     },
     {
       "ticker": "ZTS",
-      "ytd": -35.94
+      "ytd": -36.18
     }
   ],
   "SP500_CONS_DISC": [
     {
       "ticker": "ABNB",
-      "ytd": 38.28
+      "ytd": 36.97
     },
     {
       "ticker": "AMZN",
-      "ytd": 15.57
+      "ytd": 14.25
     },
     {
       "ticker": "APTV",
@@ -3285,265 +3285,265 @@
     },
     {
       "ticker": "AZO",
-      "ytd": -2.71
+      "ytd": -4.46
     },
     {
       "ticker": "BBY",
-      "ytd": 56.7
+      "ytd": 56.92
     },
     {
       "ticker": "BKNG",
-      "ytd": -28.27
+      "ytd": -30.03
     },
     {
       "ticker": "CCL",
-      "ytd": -3.39
+      "ytd": -2.9
     },
     {
       "ticker": "CVNA",
-      "ytd": -8.34
+      "ytd": -11.26
     },
     {
       "ticker": "CMG",
-      "ytd": 2.76
+      "ytd": 2.96
     },
     {
       "ticker": "DRI",
-      "ytd": 34.43
+      "ytd": 34.46
     },
     {
       "ticker": "DECK",
-      "ytd": -22.54
+      "ytd": -24.17
     },
     {
       "ticker": "DPZ",
-      "ytd": -15.74
+      "ytd": -14.71
     },
     {
       "ticker": "DASH",
-      "ytd": -20.01
+      "ytd": -20.59
     },
     {
       "ticker": "DHI",
-      "ytd": 2.59
+      "ytd": 2.19
     },
     {
       "ticker": "EBAY",
-      "ytd": 27.09
+      "ytd": 24.48
     },
     {
       "ticker": "EXPE",
-      "ytd": -9.32
+      "ytd": -9.9
     },
     {
       "ticker": "F",
-      "ytd": -8.15
+      "ytd": -11.14
     },
     {
       "ticker": "GRMN",
-      "ytd": 46.16
+      "ytd": 44.61
     },
     {
       "ticker": "GM",
-      "ytd": 5.24
+      "ytd": 1.41
     },
     {
       "ticker": "GPC",
-      "ytd": 2.75
+      "ytd": 1.85
     },
     {
       "ticker": "HAS",
-      "ytd": 40.91
+      "ytd": 38.71
     },
     {
       "ticker": "HLT",
-      "ytd": 27.09
+      "ytd": 26.15
     },
     {
       "ticker": "HD",
-      "ytd": 5.34
+      "ytd": 4.84
     },
     {
       "ticker": "LVS",
-      "ytd": -42.14
+      "ytd": -44.01
     },
     {
       "ticker": "LEN",
-      "ytd": -22.28
+      "ytd": -22.58
     },
     {
       "ticker": "LOW",
-      "ytd": -1.98
+      "ytd": -1.45
     },
     {
       "ticker": "LULU",
-      "ytd": -50.44
+      "ytd": -51.07
     },
     {
       "ticker": "MAR",
-      "ytd": 36.59
+      "ytd": 36.34
     },
     {
       "ticker": "MCD",
-      "ytd": -6.17
+      "ytd": -4.86
     },
     {
       "ticker": "MGM",
-      "ytd": -7.45
+      "ytd": -8.3
     },
     {
       "ticker": "NKE",
-      "ytd": -41.65
+      "ytd": -40.82
     },
     {
       "ticker": "NCLH",
-      "ytd": -15.21
+      "ytd": -15.98
     },
     {
       "ticker": "NVR",
-      "ytd": -21.84
+      "ytd": -22.42
     },
     {
       "ticker": "ORLY",
-      "ytd": 3.59
+      "ytd": 0.56
     },
     {
       "ticker": "PHM",
-      "ytd": 7.09
+      "ytd": 7.33
     },
     {
       "ticker": "RL",
-      "ytd": 13.71
+      "ytd": 12.49
     },
     {
       "ticker": "ROST",
-      "ytd": 15.47
+      "ytd": 13.85
     },
     {
       "ticker": "RCL",
-      "ytd": 18.78
+      "ytd": 19.54
     },
     {
       "ticker": "SBUX",
-      "ytd": 35.62
+      "ytd": 33.43
     },
     {
       "ticker": "TPR",
-      "ytd": 3.53
+      "ytd": 3.18
     },
     {
       "ticker": "TSLA",
-      "ytd": -3.07
+      "ytd": -3.04
     },
     {
       "ticker": "TJX",
-      "ytd": -10.83
+      "ytd": -9.71
     },
     {
       "ticker": "TSCO",
-      "ytd": -23.68
+      "ytd": -23.8
     },
     {
       "ticker": "ULTA",
-      "ytd": 4.66
+      "ytd": 2.65
     },
     {
       "ticker": "WSM",
-      "ytd": 5.05
+      "ytd": 4.11
     },
     {
       "ticker": "WYNN",
-      "ytd": -32.13
+      "ytd": -32.5
     },
     {
       "ticker": "YUM",
-      "ytd": 12.11
+      "ytd": 13.05
     }
   ],
   "SP500_ENERGY": [
     {
       "ticker": "APA",
-      "ytd": 95.05
+      "ytd": 83.33
     },
     {
       "ticker": "BKR",
-      "ytd": 6.48
+      "ytd": 6.46
     },
     {
       "ticker": "CVX",
-      "ytd": 43.94
+      "ytd": 41.16
     },
     {
       "ticker": "COP",
-      "ytd": 50.37
+      "ytd": 46.29
     },
     {
       "ticker": "DVN",
-      "ytd": 21.53
+      "ytd": 16.83
     },
     {
       "ticker": "FANG",
-      "ytd": 26.88
+      "ytd": 21.97
     },
     {
       "ticker": "EOG",
-      "ytd": 49.09
+      "ytd": 44.04
     },
     {
       "ticker": "EQT",
-      "ytd": 0.23
+      "ytd": -2.72
     },
     {
       "ticker": "EXE",
-      "ytd": -17.44
+      "ytd": -19.67
     },
     {
       "ticker": "XOM",
-      "ytd": 37.38
+      "ytd": 35.06
     },
     {
       "ticker": "HAL",
-      "ytd": 11.38
+      "ytd": 8.69
     },
     {
       "ticker": "KMI",
-      "ytd": 26.31
+      "ytd": 23.99
     },
     {
       "ticker": "MPC",
-      "ytd": 132.77
+      "ytd": 130.84
     },
     {
       "ticker": "OXY",
-      "ytd": 35.08
+      "ytd": 31.6
     },
     {
       "ticker": "OKE",
-      "ytd": 30.3
+      "ytd": 27.97
     },
     {
       "ticker": "PSX",
-      "ytd": 98.44
+      "ytd": 97.45
     },
     {
       "ticker": "SLB",
-      "ytd": 24.6
+      "ytd": 25.01
     },
     {
       "ticker": "TRGP",
-      "ytd": 69.2
+      "ytd": 65.34
     },
     {
       "ticker": "TPL",
-      "ytd": -7.23
+      "ytd": -7.5
     },
     {
       "ticker": "VLO",
-      "ytd": 117.26
+      "ytd": 119.87
     },
     {
       "ticker": "WMB",
-      "ytd": 22.38
+      "ytd": 24.0
     }
   ],
   "NIFTY50": [
@@ -3823,7 +3823,7 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -1.0
+      "ytd": -1.66
     },
     {
       "ticker": "IOC",
@@ -4081,7 +4081,7 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -1.0
+      "ytd": -1.66
     },
     {
       "ticker": "IDFCFIRSTB",
@@ -5449,7 +5449,7 @@
     },
     {
       "ticker": "HEG",
-      "ytd": -43.19
+      "ytd": -35.47
     },
     {
       "ticker": "HERITGFOOD",
@@ -5541,7 +5541,7 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -1.0
+      "ytd": -1.66
     },
     {
       "ticker": "ICIL",

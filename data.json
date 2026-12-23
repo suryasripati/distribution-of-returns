@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "Dec 22, 2026",
+  "lastUpdated": "Dec 23, 2026",
   "indexReturns": {
-    "NASDAQ100": 10.68,
-    "SP500": 7.15,
+    "NASDAQ100": 9.21,
+    "SP500": 6.7,
     "SP500_IT": 17.43,
     "SP500_FIN": 1.65,
     "SP500_HEALTH": 16.39,
     "SP500_CONS_DISC": 0.16,
     "SP500_ENERGY": 36.17,
-    "NIFTY50": -2.2,
+    "NIFTY50": -2.23,
     "NIFTYNEXT50": 3.74,
-    "NIFTYIT": -13.97,
-    "NIFTYBANK": 5.3,
-    "NIFTYFINSRV": -6.18,
-    "NIFTYMIDCAP100": -0.55,
-    "NIFTY500": -0.77
+    "NIFTYIT": -14.22,
+    "NIFTYBANK": 5.35,
+    "NIFTYFINSRV": -6.69,
+    "NIFTYMIDCAP100": -0.75,
+    "NIFTY500": -0.76
   },
   "NASDAQ100": [
     {
@@ -171,7 +171,7 @@
     },
     {
       "ticker": "KLAC",
-      "ytd": 15.98
+      "ytd": 0.0
     },
     {
       "ticker": "SNPS",
@@ -1353,7 +1353,7 @@
     },
     {
       "ticker": "HUBB",
-      "ytd": -3.77
+      "ytd": -5.48
     },
     {
       "ticker": "HUM",
@@ -3553,11 +3553,11 @@
   "NIFTY50": [
     {
       "ticker": "ADANIENT",
-      "ytd": 0.3
+      "ytd": 0.41
     },
     {
       "ticker": "ADANIPORTS",
-      "ytd": 23.14
+      "ytd": 23.26
     },
     {
       "ticker": "APOLLOHOSP",
@@ -3565,11 +3565,11 @@
     },
     {
       "ticker": "ASIANPAINT",
-      "ytd": -6.32
+      "ytd": -8.7
     },
     {
       "ticker": "AXISBANK",
-      "ytd": 9.35
+      "ytd": 9.55
     },
     {
       "ticker": "BAJAJ-AUTO",
@@ -3585,27 +3585,27 @@
     },
     {
       "ticker": "BEL",
-      "ytd": 7.76
+      "ytd": 7.72
     },
     {
       "ticker": "BPCL",
-      "ytd": -19.95
+      "ytd": -20.21
     },
     {
       "ticker": "BHARTIARTL",
-      "ytd": -3.23
+      "ytd": -4.52
     },
     {
       "ticker": "BRITANNIA",
-      "ytd": -18.17
+      "ytd": -19.39
     },
     {
       "ticker": "CIPLA",
-      "ytd": 2.6
+      "ytd": 1.78
     },
     {
       "ticker": "COALINDIA",
-      "ytd": 3.05
+      "ytd": 3.43
     },
     {
       "ticker": "DIVISLAB",
@@ -3613,11 +3613,11 @@
     },
     {
       "ticker": "DRREDDY",
-      "ytd": 6.54
+      "ytd": 6.08
     },
     {
       "ticker": "EICHERMOT",
-      "ytd": 15.01
+      "ytd": 15.0
     },
     {
       "ticker": "GRASIM",
@@ -3625,15 +3625,15 @@
     },
     {
       "ticker": "HCLTECH",
-      "ytd": -7.08
+      "ytd": -7.63
     },
     {
       "ticker": "HDFCBANK",
-      "ytd": -10.93
+      "ytd": -11.31
     },
     {
       "ticker": "HDFCLIFE",
-      "ytd": -21.02
+      "ytd": -21.4
     },
     {
       "ticker": "HEROMOTOCO",
@@ -3645,35 +3645,35 @@
     },
     {
       "ticker": "HINDUNILVR",
-      "ytd": -4.51
+      "ytd": -5.51
     },
     {
       "ticker": "ICICIBANK",
-      "ytd": 22.43
+      "ytd": 22.1
     },
     {
       "ticker": "ITC",
-      "ytd": -13.24
+      "ytd": -12.98
     },
     {
       "ticker": "INDUSINDBK",
-      "ytd": 12.03
+      "ytd": 11.49
     },
     {
       "ticker": "INFY",
-      "ytd": -28.51
+      "ytd": -28.31
     },
     {
       "ticker": "JSWSTEEL",
-      "ytd": 11.65
+      "ytd": 12.91
     },
     {
       "ticker": "KOTAKBANK",
-      "ytd": 17.89
+      "ytd": 16.14
     },
     {
       "ticker": "LT",
-      "ytd": 4.63
+      "ytd": 3.87
     },
     {
       "ticker": "LTIM",
@@ -3689,7 +3689,7 @@
     },
     {
       "ticker": "NTPC",
-      "ytd": -2.46
+      "ytd": -2.81
     },
     {
       "ticker": "NESTLEIND",
@@ -3697,27 +3697,27 @@
     },
     {
       "ticker": "ONGC",
-      "ytd": -3.01
+      "ytd": -2.93
     },
     {
       "ticker": "POWERGRID",
-      "ytd": 2.74
+      "ytd": 3.41
     },
     {
       "ticker": "RELIANCE",
-      "ytd": -21.22
+      "ytd": -21.25
     },
     {
       "ticker": "SBILIFE",
-      "ytd": -12.09
+      "ytd": -14.22
     },
     {
       "ticker": "SHRIRAMFIN",
-      "ytd": -12.14
+      "ytd": -13.83
     },
     {
       "ticker": "SBIN",
-      "ytd": 11.96
+      "ytd": 12.29
     },
     {
       "ticker": "SUNPHARMA",
@@ -3725,11 +3725,11 @@
     },
     {
       "ticker": "TCS",
-      "ytd": -18.75
+      "ytd": -18.13
     },
     {
       "ticker": "TATACONSUM",
-      "ytd": -1.04
+      "ytd": -2.82
     },
     {
       "ticker": "TATAMOTORS",
@@ -3737,15 +3737,15 @@
     },
     {
       "ticker": "TATASTEEL",
-      "ytd": -9.71
+      "ytd": -10.45
     },
     {
       "ticker": "TECHM",
-      "ytd": 22.58
+      "ytd": 22.35
     },
     {
       "ticker": "TITAN",
-      "ytd": 17.49
+      "ytd": 18.93
     },
     {
       "ticker": "ULTRACEMCO",
@@ -3753,21 +3753,21 @@
     },
     {
       "ticker": "WIPRO",
-      "ytd": -26.42
+      "ytd": -26.52
     }
   ],
   "NIFTYNEXT50": [
     {
       "ticker": "ABB",
-      "ytd": 47.88
+      "ytd": 47.38
     },
     {
       "ticker": "AMBUJACEM",
-      "ytd": -41.78
+      "ytd": -41.87
     },
     {
       "ticker": "BANKBARODA",
-      "ytd": -0.82
+      "ytd": -0.35
     },
     {
       "ticker": "BERGEPAINT",
@@ -3779,27 +3779,27 @@
     },
     {
       "ticker": "BOSCHLTD",
-      "ytd": 57.64
+      "ytd": 74.23
     },
     {
       "ticker": "CANBK",
-      "ytd": -16.84
+      "ytd": -17.05
     },
     {
       "ticker": "CGPOWER",
-      "ytd": 26.21
+      "ytd": 24.13
     },
     {
       "ticker": "CHOLAFIN",
-      "ytd": 1.22
+      "ytd": 0.28
     },
     {
       "ticker": "COLPAL",
-      "ytd": -17.33
+      "ytd": -20.33
     },
     {
       "ticker": "DLF",
-      "ytd": 15.86
+      "ytd": 15.27
     },
     {
       "ticker": "DMART",
@@ -3807,19 +3807,19 @@
     },
     {
       "ticker": "GAIL",
-      "ytd": 15.38
+      "ytd": 12.98
     },
     {
       "ticker": "GODREJPROP",
-      "ytd": -9.5
+      "ytd": -10.72
     },
     {
       "ticker": "HAL",
-      "ytd": 32.38
+      "ytd": 32.1
     },
     {
       "ticker": "HAVELLS",
-      "ytd": -25.19
+      "ytd": -25.83
     },
     {
       "ticker": "ICICIGI",
@@ -3827,11 +3827,11 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -9.1
+      "ytd": -8.51
     },
     {
       "ticker": "IOC",
-      "ytd": -11.31
+      "ytd": -10.64
     },
     {
       "ticker": "IRCTC",
@@ -3839,15 +3839,15 @@
     },
     {
       "ticker": "IRFC",
-      "ytd": -37.7
+      "ytd": -37.71
     },
     {
       "ticker": "JINDALSTEL",
-      "ytd": 2.42
+      "ytd": 2.96
     },
     {
       "ticker": "JIOFIN",
-      "ytd": -30.68
+      "ytd": -31.6
     },
     {
       "ticker": "JSWENERGY",
@@ -3859,7 +3859,7 @@
     },
     {
       "ticker": "LODHA",
-      "ytd": 16.93
+      "ytd": 18.21
     },
     {
       "ticker": "MAXHEALTH",
@@ -3867,7 +3867,7 @@
     },
     {
       "ticker": "MOTHERSON",
-      "ytd": 35.15
+      "ytd": 34.68
     },
     {
       "ticker": "NAUKRI",
@@ -3875,11 +3875,11 @@
     },
     {
       "ticker": "NHPC",
-      "ytd": -2.94
+      "ytd": -1.07
     },
     {
       "ticker": "OIL",
-      "ytd": 2.89
+      "ytd": 0.48
     },
     {
       "ticker": "PAYTM",
@@ -3887,15 +3887,15 @@
     },
     {
       "ticker": "PFC",
-      "ytd": -10.71
+      "ytd": -12.41
     },
     {
       "ticker": "PNB",
-      "ytd": 17.26
+      "ytd": 17.68
     },
     {
       "ticker": "POLICYBZR",
-      "ytd": -31.14
+      "ytd": -32.26
     },
     {
       "ticker": "POONAWALLA",
@@ -3907,15 +3907,15 @@
     },
     {
       "ticker": "RVNL",
-      "ytd": -49.37
+      "ytd": -49.45
     },
     {
       "ticker": "SIEMENS",
-      "ytd": 23.52
+      "ytd": 20.52
     },
     {
       "ticker": "SRF",
-      "ytd": -13.27
+      "ytd": -17.1
     },
     {
       "ticker": "SUPREMEIND",
@@ -3923,7 +3923,7 @@
     },
     {
       "ticker": "TATAPOWER",
-      "ytd": -14.52
+      "ytd": -14.99
     },
     {
       "ticker": "TRENT",
@@ -3931,23 +3931,23 @@
     },
     {
       "ticker": "TORNTPHARM",
-      "ytd": 34.34
+      "ytd": 33.83
     },
     {
       "ticker": "TVSMOTOR",
-      "ytd": 12.61
+      "ytd": 12.53
     },
     {
       "ticker": "UNITDSPR",
-      "ytd": 1.12
+      "ytd": 0.77
     },
     {
       "ticker": "VBL",
-      "ytd": -12.57
+      "ytd": -12.72
     },
     {
       "ticker": "VEDL",
-      "ytd": -61.24
+      "ytd": -61.61
     },
     {
       "ticker": "ZOMATO",
@@ -3955,29 +3955,29 @@
     },
     {
       "ticker": "ZYDUSLIFE",
-      "ytd": 45.48
+      "ytd": 45.89
     }
   ],
   "NIFTYIT": [
     {
       "ticker": "TCS",
-      "ytd": -18.75
+      "ytd": -18.13
     },
     {
       "ticker": "INFY",
-      "ytd": -28.51
+      "ytd": -28.31
     },
     {
       "ticker": "HCLTECH",
-      "ytd": -7.08
+      "ytd": -7.63
     },
     {
       "ticker": "WIPRO",
-      "ytd": -26.42
+      "ytd": -26.52
     },
     {
       "ticker": "TECHM",
-      "ytd": 22.58
+      "ytd": 22.35
     },
     {
       "ticker": "LTIM",
@@ -3989,7 +3989,7 @@
     },
     {
       "ticker": "COFORGE",
-      "ytd": 40.11
+      "ytd": 40.15
     },
     {
       "ticker": "MPHASIS",
@@ -4003,43 +4003,43 @@
   "NIFTYBANK": [
     {
       "ticker": "HDFCBANK",
-      "ytd": -10.93
+      "ytd": -11.31
     },
     {
       "ticker": "ICICIBANK",
-      "ytd": 22.43
+      "ytd": 22.1
     },
     {
       "ticker": "SBIN",
-      "ytd": 11.96
+      "ytd": 12.29
     },
     {
       "ticker": "KOTAKBANK",
-      "ytd": 17.89
+      "ytd": 16.14
     },
     {
       "ticker": "AXISBANK",
-      "ytd": 9.35
+      "ytd": 9.55
     },
     {
       "ticker": "BANKBARODA",
-      "ytd": -0.82
+      "ytd": -0.35
     },
     {
       "ticker": "PNB",
-      "ytd": 17.26
+      "ytd": 17.68
     },
     {
       "ticker": "CANBK",
-      "ytd": -16.84
+      "ytd": -17.05
     },
     {
       "ticker": "FEDERALBNK",
-      "ytd": 26.93
+      "ytd": 27.38
     },
     {
       "ticker": "IDFCFIRSTB",
-      "ytd": -5.99
+      "ytd": -5.11
     },
     {
       "ticker": "AUBANK",
@@ -4047,13 +4047,13 @@
     },
     {
       "ticker": "INDUSINDBK",
-      "ytd": 12.03
+      "ytd": 11.49
     }
   ],
   "NIFTYFINSRV": [
     {
       "ticker": "AXISBANK",
-      "ytd": 9.35
+      "ytd": 9.55
     },
     {
       "ticker": "BAJFINANCE",
@@ -4065,19 +4065,19 @@
     },
     {
       "ticker": "CHOLAFIN",
-      "ytd": 1.22
+      "ytd": 0.28
     },
     {
       "ticker": "HDFCBANK",
-      "ytd": -10.93
+      "ytd": -11.31
     },
     {
       "ticker": "HDFCLIFE",
-      "ytd": -21.02
+      "ytd": -21.4
     },
     {
       "ticker": "ICICIBANK",
-      "ytd": 22.43
+      "ytd": 22.1
     },
     {
       "ticker": "ICICIGI",
@@ -4085,19 +4085,19 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -9.1
+      "ytd": -8.51
     },
     {
       "ticker": "IDFCFIRSTB",
-      "ytd": -5.99
+      "ytd": -5.11
     },
     {
       "ticker": "JIOFIN",
-      "ytd": -30.68
+      "ytd": -31.6
     },
     {
       "ticker": "KOTAKBANK",
-      "ytd": 17.89
+      "ytd": 16.14
     },
     {
       "ticker": "LICHSGFIN",
@@ -4109,11 +4109,11 @@
     },
     {
       "ticker": "MUTHOOTFIN",
-      "ytd": -35.28
+      "ytd": -36.29
     },
     {
       "ticker": "PFC",
-      "ytd": -10.71
+      "ytd": -12.41
     },
     {
       "ticker": "REC",
@@ -4121,29 +4121,29 @@
     },
     {
       "ticker": "SBICARD",
-      "ytd": -36.08
+      "ytd": -37.55
     },
     {
       "ticker": "SBILIFE",
-      "ytd": -12.09
+      "ytd": -14.22
     },
     {
       "ticker": "SBIN",
-      "ytd": 11.96
+      "ytd": 12.29
     },
     {
       "ticker": "SHRIRAMFIN",
-      "ytd": -12.14
+      "ytd": -13.83
     }
   ],
   "NIFTYMIDCAP100": [
     {
       "ticker": "ABCAPITAL",
-      "ytd": 12.16
+      "ytd": 10.4
     },
     {
       "ticker": "ABFRL",
-      "ytd": -54.9
+      "ytd": -55.78
     },
     {
       "ticker": "AARTIIND",
@@ -4163,7 +4163,7 @@
     },
     {
       "ticker": "AUROPHARMA",
-      "ytd": 63.16
+      "ytd": 65.09
     },
     {
       "ticker": "AUBANK",
@@ -4175,7 +4175,7 @@
     },
     {
       "ticker": "BANDHANBNK",
-      "ytd": 6.93
+      "ytd": 4.6
     },
     {
       "ticker": "BATAINDIA",
@@ -4183,15 +4183,15 @@
     },
     {
       "ticker": "BHEL",
-      "ytd": 55.72
+      "ytd": 54.06
     },
     {
       "ticker": "BIOCON",
-      "ytd": 12.27
+      "ytd": 11.6
     },
     {
       "ticker": "BSOFT",
-      "ytd": -36.77
+      "ytd": -36.69
     },
     {
       "ticker": "CANFINHOME",
@@ -4203,15 +4203,15 @@
     },
     {
       "ticker": "CONCOR",
-      "ytd": -22.41
+      "ytd": -21.35
     },
     {
       "ticker": "COROMANDEL",
-      "ytd": -8.3
+      "ytd": -10.08
     },
     {
       "ticker": "CROMPTON",
-      "ytd": -8.03
+      "ytd": -8.83
     },
     {
       "ticker": "CUMMINSIND",
@@ -4227,7 +4227,7 @@
     },
     {
       "ticker": "DELHIVERY",
-      "ytd": 16.08
+      "ytd": 14.73
     },
     {
       "ticker": "DIXON",
@@ -4235,7 +4235,7 @@
     },
     {
       "ticker": "ESCORTS",
-      "ytd": -36.1
+      "ytd": -37.51
     },
     {
       "ticker": "EXIDEIND",
@@ -4243,7 +4243,7 @@
     },
     {
       "ticker": "FEDERALBNK",
-      "ytd": 26.93
+      "ytd": 27.38
     },
     {
       "ticker": "GLAXO",
@@ -4251,11 +4251,11 @@
     },
     {
       "ticker": "GLENMARK",
-      "ytd": 62.53
+      "ytd": 64.55
     },
     {
       "ticker": "GODREJPROP",
-      "ytd": -9.5
+      "ytd": -10.72
     },
     {
       "ticker": "GUJGASLTD",
@@ -4271,7 +4271,7 @@
     },
     {
       "ticker": "HONAUT",
-      "ytd": -13.1
+      "ytd": -14.62
     },
     {
       "ticker": "INDIAMART",
@@ -4279,31 +4279,31 @@
     },
     {
       "ticker": "INDHOTEL",
-      "ytd": 21.83
+      "ytd": 20.91
     },
     {
       "ticker": "IPCALAB",
-      "ytd": 30.5
+      "ytd": 31.04
     },
     {
       "ticker": "JUBLFOOD",
-      "ytd": -22.04
+      "ytd": -24.02
     },
     {
       "ticker": "KALYANKJIL",
-      "ytd": 41.91
+      "ytd": 45.37
     },
     {
       "ticker": "KEI",
-      "ytd": -18.01
+      "ytd": -19.5
     },
     {
       "ticker": "KPITTECH",
-      "ytd": -51.19
+      "ytd": -51.42
     },
     {
       "ticker": "LAURUSLABS",
-      "ytd": 142.65
+      "ytd": 157.93
     },
     {
       "ticker": "LICHSGFIN",
@@ -4311,7 +4311,7 @@
     },
     {
       "ticker": "LUPIN",
-      "ytd": 3.88
+      "ytd": 2.75
     },
     {
       "ticker": "MFSL",
@@ -4327,23 +4327,23 @@
     },
     {
       "ticker": "MUTHOOTFIN",
-      "ytd": -35.28
+      "ytd": -36.29
     },
     {
       "ticker": "NATIONALUM",
-      "ytd": -0.7
+      "ytd": -2.4
     },
     {
       "ticker": "NAVINFLUOR",
-      "ytd": 98.24
+      "ytd": 96.55
     },
     {
       "ticker": "NMDC",
-      "ytd": -17.86
+      "ytd": -18.86
     },
     {
       "ticker": "OBEROIRLTY",
-      "ytd": 6.84
+      "ytd": 4.44
     },
     {
       "ticker": "PETRONET",
@@ -4351,27 +4351,27 @@
     },
     {
       "ticker": "POLYCAB",
-      "ytd": -3.76
+      "ytd": -4.93
     },
     {
       "ticker": "RBLBANK",
-      "ytd": 29.88
+      "ytd": 28.78
     },
     {
       "ticker": "SAIL",
-      "ytd": 5.06
+      "ytd": 4.69
     },
     {
       "ticker": "SUZLON",
-      "ytd": -39.05
+      "ytd": -40.88
     },
     {
       "ticker": "TATACOMM",
-      "ytd": -2.32
+      "ytd": -5.22
     },
     {
       "ticker": "TATAELXSI",
-      "ytd": -25.78
+      "ytd": -26.27
     },
     {
       "ticker": "TIINDIA",
@@ -4379,23 +4379,23 @@
     },
     {
       "ticker": "UNIONBANK",
-      "ytd": 30.79
+      "ytd": 29.85
     },
     {
       "ticker": "UPL",
-      "ytd": -37.5
+      "ytd": -38.69
     },
     {
       "ticker": "VOLTAS",
-      "ytd": -14.76
+      "ytd": -13.48
     },
     {
       "ticker": "YESBANK",
-      "ytd": -14.05
+      "ytd": -14.75
     },
     {
       "ticker": "ZYDUSLIFE",
-      "ytd": 45.48
+      "ytd": 45.89
     },
     {
       "ticker": "AIAENG",
@@ -4423,7 +4423,7 @@
     },
     {
       "ticker": "BEML",
-      "ytd": 30.67
+      "ytd": 33.38
     },
     {
       "ticker": "BLSTARLTD",
@@ -4431,15 +4431,15 @@
     },
     {
       "ticker": "CARBORUNIV",
-      "ytd": 24.38
+      "ytd": 21.09
     },
     {
       "ticker": "CASTROLIND",
-      "ytd": 6.44
+      "ytd": 5.86
     },
     {
       "ticker": "CEATLTD",
-      "ytd": -6.75
+      "ytd": -8.87
     },
     {
       "ticker": "CENTURYTEX",
@@ -4447,11 +4447,11 @@
     },
     {
       "ticker": "CERA",
-      "ytd": -10.06
+      "ytd": -11.16
     },
     {
       "ticker": "CESC",
-      "ytd": -18.36
+      "ytd": -19.51
     },
     {
       "ticker": "CHALET",
@@ -4471,7 +4471,7 @@
     },
     {
       "ticker": "CYIENT",
-      "ytd": 33.43
+      "ytd": 36.16
     },
     {
       "ticker": "DCMSHRIRAM",
@@ -4483,7 +4483,7 @@
     },
     {
       "ticker": "DEVYANI",
-      "ytd": -16.1
+      "ytd": -18.13
     },
     {
       "ticker": "EIDPARRY",
@@ -4499,11 +4499,11 @@
     },
     {
       "ticker": "FORTIS",
-      "ytd": -0.65
+      "ytd": -2.07
     },
     {
       "ticker": "GESHIP",
-      "ytd": 46.71
+      "ytd": 47.19
     },
     {
       "ticker": "GLS",
@@ -4525,11 +4525,11 @@
     },
     {
       "ticker": "3MINDIA",
-      "ytd": -20.72
+      "ytd": -21.36
     },
     {
       "ticker": "ABB",
-      "ytd": 47.88
+      "ytd": 47.38
     },
     {
       "ticker": "ACC",
@@ -4553,11 +4553,11 @@
     },
     {
       "ticker": "ABCAPITAL",
-      "ytd": 12.16
+      "ytd": 10.4
     },
     {
       "ticker": "ABFRL",
-      "ytd": -54.9
+      "ytd": -55.78
     },
     {
       "ticker": "ACE",
@@ -4565,19 +4565,19 @@
     },
     {
       "ticker": "ADANIENSOL",
-      "ytd": 21.34
+      "ytd": 20.94
     },
     {
       "ticker": "ADANIENT",
-      "ytd": 0.3
+      "ytd": 0.41
     },
     {
       "ticker": "ADANIGREEN",
-      "ytd": 6.71
+      "ytd": 2.73
     },
     {
       "ticker": "ADANIPORTS",
-      "ytd": 23.14
+      "ytd": 23.26
     },
     {
       "ticker": "ADANIPOVR",
@@ -4597,7 +4597,7 @@
     },
     {
       "ticker": "AFCONS",
-      "ytd": -49.72
+      "ytd": -51.32
     },
     {
       "ticker": "AGI",
@@ -4629,7 +4629,7 @@
     },
     {
       "ticker": "ALLCARGO",
-      "ytd": -21.99
+      "ytd": -22.27
     },
     {
       "ticker": "ALLSEC",
@@ -4645,11 +4645,11 @@
     },
     {
       "ticker": "AMBER",
-      "ytd": -0.34
+      "ytd": -1.51
     },
     {
       "ticker": "AMBUJACEM",
-      "ytd": -41.78
+      "ytd": -41.87
     },
     {
       "ticker": "ANANDRATHI",
@@ -4657,15 +4657,15 @@
     },
     {
       "ticker": "ANANTRAJ",
-      "ytd": -26.6
+      "ytd": -26.12
     },
     {
       "ticker": "ANGELONE",
-      "ytd": 72.26
+      "ytd": 63.98
     },
     {
       "ticker": "ANURAS",
-      "ytd": 8.75
+      "ytd": 1.94
     },
     {
       "ticker": "APAPL",
@@ -4673,7 +4673,7 @@
     },
     {
       "ticker": "APARINDS",
-      "ytd": 88.4
+      "ytd": 83.16
     },
     {
       "ticker": "APEX",
@@ -4689,23 +4689,23 @@
     },
     {
       "ticker": "APOLLOTYRE",
-      "ytd": -11.32
+      "ytd": -11.66
     },
     {
       "ticker": "APTUS",
-      "ytd": -42.8
+      "ytd": -43.77
     },
     {
       "ticker": "ARCHIDPLY",
-      "ytd": -18.02
+      "ytd": -21.02
     },
     {
       "ticker": "ARE&M",
-      "ytd": -23.57
+      "ytd": -24.38
     },
     {
       "ticker": "ASHOKLEY",
-      "ytd": -20.28
+      "ytd": -21.41
     },
     {
       "ticker": "ASHOKA",
@@ -4713,11 +4713,11 @@
     },
     {
       "ticker": "ASIANPAINT",
-      "ytd": -6.32
+      "ytd": -8.7
     },
     {
       "ticker": "ASTERDM",
-      "ytd": 41.47
+      "ytd": 44.82
     },
     {
       "ticker": "ASTRAL",
@@ -4733,7 +4733,7 @@
     },
     {
       "ticker": "ATGL",
-      "ytd": -14.8
+      "ytd": -17.19
     },
     {
       "ticker": "ATUL",
@@ -4745,19 +4745,19 @@
     },
     {
       "ticker": "AUROPHARMA",
-      "ytd": 63.16
+      "ytd": 65.09
     },
     {
       "ticker": "AVANTIFEED",
-      "ytd": -5.45
+      "ytd": -6.14
     },
     {
       "ticker": "AWL",
-      "ytd": -34.12
+      "ytd": -35.42
     },
     {
       "ticker": "AXISBANK",
-      "ytd": 9.35
+      "ytd": 9.55
     },
     {
       "ticker": "BARTRA",
@@ -4769,7 +4769,7 @@
     },
     {
       "ticker": "BAJAJHCARE",
-      "ytd": 8.36
+      "ytd": 12.84
     },
     {
       "ticker": "BAJAJHLDNG",
@@ -4797,23 +4797,23 @@
     },
     {
       "ticker": "BALRAMCHIN",
-      "ytd": 47.35
+      "ytd": 45.64
     },
     {
       "ticker": "BANDHANBNK",
-      "ytd": 6.93
+      "ytd": 4.6
     },
     {
       "ticker": "BANKBARODA",
-      "ytd": -0.82
+      "ytd": -0.35
     },
     {
       "ticker": "BANKINDIA",
-      "ytd": 12.97
+      "ytd": 14.37
     },
     {
       "ticker": "MAHABANK",
-      "ytd": 42.28
+      "ytd": 36.66
     },
     {
       "ticker": "BATAINDIA",
@@ -4833,15 +4833,15 @@
     },
     {
       "ticker": "BEL",
-      "ytd": 7.76
+      "ytd": 7.72
     },
     {
       "ticker": "BEML",
-      "ytd": 30.67
+      "ytd": 33.38
     },
     {
       "ticker": "BEPL",
-      "ytd": 14.01
+      "ytd": 14.66
     },
     {
       "ticker": "BERGEPAINT",
@@ -4853,7 +4853,7 @@
     },
     {
       "ticker": "BGRENERGY",
-      "ytd": -18.98
+      "ytd": -19.0
     },
     {
       "ticker": "BHAGCHEM",
@@ -4869,19 +4869,19 @@
     },
     {
       "ticker": "BHARATRAS",
-      "ytd": -63.78
+      "ytd": -63.17
     },
     {
       "ticker": "BHARTIARTL",
-      "ytd": -3.23
+      "ytd": -4.52
     },
     {
       "ticker": "BHEL",
-      "ytd": 55.72
+      "ytd": 54.06
     },
     {
       "ticker": "BIOCON",
-      "ytd": 12.27
+      "ytd": 11.6
     },
     {
       "ticker": "BIRLACORPN",
@@ -4889,7 +4889,7 @@
     },
     {
       "ticker": "BIRLAMONEY",
-      "ytd": -24.67
+      "ytd": -24.31
     },
     {
       "ticker": "BLISSGVS",
@@ -4897,7 +4897,7 @@
     },
     {
       "ticker": "BLS",
-      "ytd": -6.28
+      "ytd": -11.69
     },
     {
       "ticker": "BLSTARLTD",
@@ -4913,31 +4913,31 @@
     },
     {
       "ticker": "BOMDYEING",
-      "ytd": -29.41
+      "ytd": -29.38
     },
     {
       "ticker": "BOSCHLTD",
-      "ytd": 57.64
+      "ytd": 74.23
     },
     {
       "ticker": "BPCL",
-      "ytd": -19.95
+      "ytd": -20.21
     },
     {
       "ticker": "BRIGADE",
-      "ytd": -14.91
+      "ytd": -17.64
     },
     {
       "ticker": "BRITANNIA",
-      "ytd": -18.17
+      "ytd": -19.39
     },
     {
       "ticker": "BSE",
-      "ytd": 63.6
+      "ytd": 63.52
     },
     {
       "ticker": "BSOFT",
-      "ytd": -36.77
+      "ytd": -36.69
     },
     {
       "ticker": "CAMPUS",
@@ -4945,7 +4945,7 @@
     },
     {
       "ticker": "CANBK",
-      "ytd": -16.84
+      "ytd": -17.05
     },
     {
       "ticker": "CANFINHOME",
@@ -4957,11 +4957,11 @@
     },
     {
       "ticker": "CGPOWER",
-      "ytd": 26.21
+      "ytd": 24.13
     },
     {
       "ticker": "CARBORUNIV",
-      "ytd": 24.38
+      "ytd": 21.09
     },
     {
       "ticker": "CAREERP",
@@ -4969,7 +4969,7 @@
     },
     {
       "ticker": "CASTROLIND",
-      "ytd": 6.44
+      "ytd": 5.86
     },
     {
       "ticker": "CCL",
@@ -4977,15 +4977,15 @@
     },
     {
       "ticker": "CEATLTD",
-      "ytd": -6.75
+      "ytd": -8.87
     },
     {
       "ticker": "CENTRALBK",
-      "ytd": -13.41
+      "ytd": -14.15
     },
     {
       "ticker": "CDSL",
-      "ytd": -2.06
+      "ytd": -3.48
     },
     {
       "ticker": "CENTURYPLY",
@@ -4997,15 +4997,15 @@
     },
     {
       "ticker": "CERA",
-      "ytd": -10.06
+      "ytd": -11.16
     },
     {
       "ticker": "CESC",
-      "ytd": -18.36
+      "ytd": -19.51
     },
     {
       "ticker": "CGCL",
-      "ytd": 28.64
+      "ytd": 7.44
     },
     {
       "ticker": "CHALET",
@@ -5021,7 +5021,7 @@
     },
     {
       "ticker": "CHEMFAB",
-      "ytd": -26.35
+      "ytd": -25.79
     },
     {
       "ticker": "CHENAIPETRO",
@@ -5029,7 +5029,7 @@
     },
     {
       "ticker": "CHOLAFIN",
-      "ytd": 1.22
+      "ytd": 0.28
     },
     {
       "ticker": "CHOLAHLDNG",
@@ -5037,11 +5037,11 @@
     },
     {
       "ticker": "CIPLA",
-      "ytd": 2.6
+      "ytd": 1.78
     },
     {
       "ticker": "CLEAN",
-      "ytd": -27.14
+      "ytd": -28.21
     },
     {
       "ticker": "CLSEL",
@@ -5049,19 +5049,19 @@
     },
     {
       "ticker": "COALINDIA",
-      "ytd": 3.05
+      "ytd": 3.43
     },
     {
       "ticker": "COCHINSHIP",
-      "ytd": -32.45
+      "ytd": -32.8
     },
     {
       "ticker": "COFORGE",
-      "ytd": 40.11
+      "ytd": 40.15
     },
     {
       "ticker": "COLPAL",
-      "ytd": -17.33
+      "ytd": -20.33
     },
     {
       "ticker": "CIPOLL",
@@ -5069,11 +5069,11 @@
     },
     {
       "ticker": "CONCOR",
-      "ytd": -22.41
+      "ytd": -21.35
     },
     {
       "ticker": "COROMANDEL",
-      "ytd": -8.3
+      "ytd": -10.08
     },
     {
       "ticker": "CRAFTSMAN",
@@ -5085,7 +5085,7 @@
     },
     {
       "ticker": "CROMPTON",
-      "ytd": -8.03
+      "ytd": -8.83
     },
     {
       "ticker": "CSBBANK",
@@ -5097,7 +5097,7 @@
     },
     {
       "ticker": "CYIENT",
-      "ytd": 33.43
+      "ytd": 36.16
     },
     {
       "ticker": "DCAL",
@@ -5109,7 +5109,7 @@
     },
     {
       "ticker": "DCM",
-      "ytd": -21.49
+      "ytd": -21.44
     },
     {
       "ticker": "DCMSHRIRAM",
@@ -5125,11 +5125,11 @@
     },
     {
       "ticker": "DELHIVERY",
-      "ytd": 16.08
+      "ytd": 14.73
     },
     {
       "ticker": "DELTACORP",
-      "ytd": 7.47
+      "ytd": 7.01
     },
     {
       "ticker": "DEN",
@@ -5137,7 +5137,7 @@
     },
     {
       "ticker": "DEVYANI",
-      "ytd": -16.1
+      "ytd": -18.13
     },
     {
       "ticker": "DIVISLAB",
@@ -5149,7 +5149,7 @@
     },
     {
       "ticker": "DLF",
-      "ytd": 15.86
+      "ytd": 15.27
     },
     {
       "ticker": "DMART",
@@ -5161,7 +5161,7 @@
     },
     {
       "ticker": "DODLA",
-      "ytd": -16.11
+      "ytd": -12.33
     },
     {
       "ticker": "DOLATALG",
@@ -5173,7 +5173,7 @@
     },
     {
       "ticker": "DRREDDY",
-      "ytd": 6.54
+      "ytd": 6.08
     },
     {
       "ticker": "ECLERX",
@@ -5185,7 +5185,7 @@
     },
     {
       "ticker": "EICHERMOT",
-      "ytd": 15.01
+      "ytd": 15.0
     },
     {
       "ticker": "EIDPARRY",
@@ -5193,7 +5193,7 @@
     },
     {
       "ticker": "EIHOTEL",
-      "ytd": -0.82
+      "ytd": -4.27
     },
     {
       "ticker": "ELGIEQUIP",
@@ -5201,11 +5201,11 @@
     },
     {
       "ticker": "EMAMILTD",
-      "ytd": -20.27
+      "ytd": -19.99
     },
     {
       "ticker": "EMIL",
-      "ytd": 31.84
+      "ytd": 23.19
     },
     {
       "ticker": "EMKARE",
@@ -5213,7 +5213,7 @@
     },
     {
       "ticker": "EMMBI",
-      "ytd": -28.35
+      "ytd": -29.54
     },
     {
       "ticker": "ENDURANCE",
@@ -5225,7 +5225,7 @@
     },
     {
       "ticker": "EPL",
-      "ytd": -1.77
+      "ytd": -4.82
     },
     {
       "ticker": "EQUITASBNK",
@@ -5237,7 +5237,7 @@
     },
     {
       "ticker": "ESCORTS",
-      "ytd": -36.1
+      "ytd": -37.51
     },
     {
       "ticker": "EXIDEIND",
@@ -5245,11 +5245,11 @@
     },
     {
       "ticker": "FDC",
-      "ytd": -16.59
+      "ytd": -16.56
     },
     {
       "ticker": "FEDERALBNK",
-      "ytd": 26.93
+      "ytd": 27.38
     },
     {
       "ticker": "FACT",
@@ -5257,15 +5257,15 @@
     },
     {
       "ticker": "FINCABLES",
-      "ytd": 34.47
+      "ytd": 31.19
     },
     {
       "ticker": "FINPIPE",
-      "ytd": -21.85
+      "ytd": -22.76
     },
     {
       "ticker": "FINOPB",
-      "ytd": -57.16
+      "ytd": -57.35
     },
     {
       "ticker": "FLAIR",
@@ -5273,11 +5273,11 @@
     },
     {
       "ticker": "FSL",
-      "ytd": -8.53
+      "ytd": -6.72
     },
     {
       "ticker": "FORTIS",
-      "ytd": -0.65
+      "ytd": -2.07
     },
     {
       "ticker": "FOUNDRY",
@@ -5289,7 +5289,7 @@
     },
     {
       "ticker": "GAIL",
-      "ytd": 15.38
+      "ytd": 12.98
     },
     {
       "ticker": "GALAXYSURF",
@@ -5297,7 +5297,7 @@
     },
     {
       "ticker": "GANESHBE",
-      "ytd": 6.25
+      "ytd": 3.8
     },
     {
       "ticker": "GARFIBRES",
@@ -5325,7 +5325,7 @@
     },
     {
       "ticker": "GLENMARK",
-      "ytd": 62.53
+      "ytd": 64.55
     },
     {
       "ticker": "GLS",
@@ -5333,15 +5333,15 @@
     },
     {
       "ticker": "GMDCLTD",
-      "ytd": -28.49
+      "ytd": -27.44
     },
     {
       "ticker": "GODREJAGRO",
-      "ytd": 2.27
+      "ytd": 7.59
     },
     {
       "ticker": "GODREJCP",
-      "ytd": -28.06
+      "ytd": -28.27
     },
     {
       "ticker": "GODREJIND",
@@ -5349,7 +5349,7 @@
     },
     {
       "ticker": "GODREJPROP",
-      "ytd": -9.5
+      "ytd": -10.72
     },
     {
       "ticker": "GOKEX",
@@ -5369,7 +5369,7 @@
     },
     {
       "ticker": "GPPL",
-      "ytd": -7.47
+      "ytd": -8.98
     },
     {
       "ticker": "GRANULES",
@@ -5413,7 +5413,7 @@
     },
     {
       "ticker": "GNFC",
-      "ytd": -9.66
+      "ytd": -11.66
     },
     {
       "ticker": "GVKPIL",
@@ -5421,7 +5421,7 @@
     },
     {
       "ticker": "HAL",
-      "ytd": 32.38
+      "ytd": 32.1
     },
     {
       "ticker": "HAPPSTMNDS",
@@ -5433,11 +5433,11 @@
     },
     {
       "ticker": "HAVELLS",
-      "ytd": -25.19
+      "ytd": -25.83
     },
     {
       "ticker": "HCLTECH",
-      "ytd": -7.08
+      "ytd": -7.63
     },
     {
       "ticker": "HDFCAMC",
@@ -5445,15 +5445,15 @@
     },
     {
       "ticker": "HDFCBANK",
-      "ytd": -10.93
+      "ytd": -11.31
     },
     {
       "ticker": "HDFCLIFE",
-      "ytd": -21.02
+      "ytd": -21.4
     },
     {
       "ticker": "HEG",
-      "ytd": -38.0
+      "ytd": -42.61
     },
     {
       "ticker": "HERITGFOOD",
@@ -5465,7 +5465,7 @@
     },
     {
       "ticker": "HFCL",
-      "ytd": 155.27
+      "ytd": 152.7
     },
     {
       "ticker": "HGS",
@@ -5489,7 +5489,7 @@
     },
     {
       "ticker": "HINDCOPPER",
-      "ytd": -27.05
+      "ytd": -27.82
     },
     {
       "ticker": "HINDOILEX",
@@ -5501,11 +5501,11 @@
     },
     {
       "ticker": "HINDUNILVR",
-      "ytd": -4.51
+      "ytd": -5.51
     },
     {
       "ticker": "HINDZINC",
-      "ytd": -10.73
+      "ytd": -12.47
     },
     {
       "ticker": "HITACHI",
@@ -5513,11 +5513,11 @@
     },
     {
       "ticker": "HOMEFIRST",
-      "ytd": -17.62
+      "ytd": -17.82
     },
     {
       "ticker": "HONAUT",
-      "ytd": -13.1
+      "ytd": -14.62
     },
     {
       "ticker": "HUDCO",
@@ -5525,7 +5525,7 @@
     },
     {
       "ticker": "HYUNDAI",
-      "ytd": -18.43
+      "ytd": -19.91
     },
     {
       "ticker": "IBREALEST",
@@ -5537,7 +5537,7 @@
     },
     {
       "ticker": "ICICIBANK",
-      "ytd": 22.43
+      "ytd": 22.1
     },
     {
       "ticker": "ICICIGI",
@@ -5545,11 +5545,11 @@
     },
     {
       "ticker": "ICICIPRULI",
-      "ytd": -9.1
+      "ytd": -8.51
     },
     {
       "ticker": "ICIL",
-      "ytd": 145.77
+      "ytd": 137.88
     },
     {
       "ticker": "ICRA",
@@ -5557,23 +5557,23 @@
     },
     {
       "ticker": "IDBI",
-      "ytd": -29.31
+      "ytd": -30.2
     },
     {
       "ticker": "IDFCFIRSTB",
-      "ytd": -5.99
+      "ytd": -5.11
     },
     {
       "ticker": "IEX",
-      "ytd": -16.65
+      "ytd": -17.1
     },
     {
       "ticker": "IFCI",
-      "ytd": -3.62
+      "ytd": -5.48
     },
     {
       "ticker": "IIFL",
-      "ytd": -25.59
+      "ytd": -27.89
     },
     {
       "ticker": "IIFLSEC",
@@ -5585,15 +5585,15 @@
     },
     {
       "ticker": "INDHOTEL",
-      "ytd": 21.83
+      "ytd": 20.91
     },
     {
       "ticker": "INDIACEM",
-      "ytd": -40.13
+      "ytd": -41.27
     },
     {
       "ticker": "INDIAGLYCO",
-      "ytd": -75.25
+      "ytd": -76.4
     },
     {
       "ticker": "INDIAMART",
@@ -5601,7 +5601,7 @@
     },
     {
       "ticker": "INDIANB",
-      "ytd": 7.2
+      "ytd": 8.28
     },
     {
       "ticker": "INDIANHOSP",
@@ -5609,7 +5609,7 @@
     },
     {
       "ticker": "INDIGO",
-      "ytd": 8.5
+      "ytd": 7.09
     },
     {
       "ticker": "INDIGOPNTS",
@@ -5617,11 +5617,11 @@
     },
     {
       "ticker": "INDUSINDBK",
-      "ytd": 12.03
+      "ytd": 11.49
     },
     {
       "ticker": "INDUSTOWER",
-      "ytd": -11.47
+      "ytd": -13.18
     },
     {
       "ticker": "INFIBEAM",
@@ -5633,7 +5633,7 @@
     },
     {
       "ticker": "INFY",
-      "ytd": -28.51
+      "ytd": -28.31
     },
     {
       "ticker": "INGERRAND",
@@ -5649,23 +5649,23 @@
     },
     {
       "ticker": "INOXWIND",
-      "ytd": -60.64
+      "ytd": -59.66
     },
     {
       "ticker": "INTELLECT",
-      "ytd": -46.35
+      "ytd": -48.43
     },
     {
       "ticker": "IOC",
-      "ytd": -11.31
+      "ytd": -10.64
     },
     {
       "ticker": "IOB",
-      "ytd": -21.99
+      "ytd": -24.55
     },
     {
       "ticker": "IPCALAB",
-      "ytd": 30.5
+      "ytd": 31.04
     },
     {
       "ticker": "IRCB",
@@ -5677,11 +5677,11 @@
     },
     {
       "ticker": "IRFC",
-      "ytd": -37.7
+      "ytd": -37.71
     },
     {
       "ticker": "IREDA",
-      "ytd": -17.99
+      "ytd": -20.28
     },
     {
       "ticker": "IRON",
@@ -5693,7 +5693,7 @@
     },
     {
       "ticker": "ITC",
-      "ytd": -13.24
+      "ytd": -12.98
     },
     {
       "ticker": "ITDC",
@@ -5717,7 +5717,7 @@
     },
     {
       "ticker": "JAIBALAJI",
-      "ytd": -12.55
+      "ytd": -14.35
     },
     {
       "ticker": "JAICORPLTD",
@@ -5733,11 +5733,11 @@
     },
     {
       "ticker": "JINDALSAW",
-      "ytd": 39.28
+      "ytd": 37.59
     },
     {
       "ticker": "JINDALSTEL",
-      "ytd": 2.42
+      "ytd": 2.96
     },
     {
       "ticker": "JINDALWORLD",
@@ -5745,11 +5745,11 @@
     },
     {
       "ticker": "JIOFIN",
-      "ytd": -30.68
+      "ytd": -31.6
     },
     {
       "ticker": "JKCEMENT",
-      "ytd": -8.98
+      "ytd": -9.18
     },
     {
       "ticker": "JKPAPER",
@@ -5757,7 +5757,7 @@
     },
     {
       "ticker": "JKTYRE",
-      "ytd": -32.89
+      "ytd": -33.53
     },
     {
       "ticker": "JMFINANCIL",
@@ -5769,7 +5769,7 @@
     },
     {
       "ticker": "JSWHL",
-      "ytd": -36.17
+      "ytd": -25.45
     },
     {
       "ticker": "JSWINFRA",
@@ -5777,15 +5777,15 @@
     },
     {
       "ticker": "JSWSTEEL",
-      "ytd": 11.65
+      "ytd": 12.91
     },
     {
       "ticker": "JTEKTINDIA",
-      "ytd": -20.89
+      "ytd": -21.52
     },
     {
       "ticker": "JUBLFOOD",
-      "ytd": -22.04
+      "ytd": -24.02
     },
     {
       "ticker": "JUBLINGREA",
@@ -5813,11 +5813,11 @@
     },
     {
       "ticker": "KPITTECH",
-      "ytd": -51.19
+      "ytd": -51.42
     },
     {
       "ticker": "KALYANKJIL",
-      "ytd": 41.91
+      "ytd": 45.37
     },
     {
       "ticker": "KANSAINER",
@@ -5825,7 +5825,7 @@
     },
     {
       "ticker": "KARURVYSYA",
-      "ytd": 17.84
+      "ytd": 15.22
     },
     {
       "ticker": "KEC",
@@ -5833,7 +5833,7 @@
     },
     {
       "ticker": "KEI",
-      "ytd": -18.01
+      "ytd": -19.5
     },
     {
       "ticker": "KENNAMET",
@@ -5849,7 +5849,7 @@
     },
     {
       "ticker": "KIRLOSENG",
-      "ytd": 36.74
+      "ytd": 33.44
     },
     {
       "ticker": "KIRLOSIND",
@@ -5861,7 +5861,7 @@
     },
     {
       "ticker": "KNRCON",
-      "ytd": -40.29
+      "ytd": -41.69
     },
     {
       "ticker": "KOLTEPATIL",
@@ -5869,11 +5869,11 @@
     },
     {
       "ticker": "KOTAKBANK",
-      "ytd": 17.89
+      "ytd": 16.14
     },
     {
       "ticker": "KPRMILL",
-      "ytd": 36.4
+      "ytd": 34.85
     },
     {
       "ticker": "KRBL",
@@ -5881,11 +5881,11 @@
     },
     {
       "ticker": "KSB",
-      "ytd": -17.81
+      "ytd": -18.62
     },
     {
       "ticker": "KSCL",
-      "ytd": -28.2
+      "ytd": -25.72
     },
     {
       "ticker": "KTC",
@@ -5897,15 +5897,15 @@
     },
     {
       "ticker": "LAOPALA",
-      "ytd": -25.28
+      "ytd": -26.39
     },
     {
       "ticker": "LAURUSLABS",
-      "ytd": 142.65
+      "ytd": 157.93
     },
     {
       "ticker": "LXCHEM",
-      "ytd": -12.78
+      "ytd": -16.71
     },
     {
       "ticker": "LEMONTREE",
@@ -5925,11 +5925,11 @@
     },
     {
       "ticker": "LLOYDSME",
-      "ytd": 13.24
+      "ytd": 12.22
     },
     {
       "ticker": "LODHA",
-      "ytd": 16.93
+      "ytd": 18.21
     },
     {
       "ticker": "LTIM",
@@ -5937,15 +5937,15 @@
     },
     {
       "ticker": "LT",
-      "ytd": 4.63
+      "ytd": 3.87
     },
     {
       "ticker": "LTTS",
-      "ytd": 4.62
+      "ytd": 9.28
     },
     {
       "ticker": "LUPIN",
-      "ytd": 3.88
+      "ytd": 2.75
     },
     {
       "ticker": "LUXIND",
@@ -5953,11 +5953,11 @@
     },
     {
       "ticker": "M&M",
-      "ytd": -6.38
+      "ytd": -6.55
     },
     {
       "ticker": "M&MFIN",
-      "ytd": -34.69
+      "ytd": -35.17
     },
     {
       "ticker": "MAFAB",
@@ -5969,7 +5969,7 @@
     },
     {
       "ticker": "MAGNUM",
-      "ytd": -22.38
+      "ytd": -23.56
     },
     {
       "ticker": "MAHINDCIE",
@@ -5989,7 +5989,7 @@
     },
     {
       "ticker": "MANAPPURAM",
-      "ytd": -20.64
+      "ytd": -23.18
     },
     {
       "ticker": "MANKIND",
@@ -6001,11 +6001,11 @@
     },
     {
       "ticker": "MARICO",
-      "ytd": 25.5
+      "ytd": 25.29
     },
     {
       "ticker": "MARKSANS",
-      "ytd": 60.53
+      "ytd": 53.95
     },
     {
       "ticker": "MARUTI",
@@ -6013,11 +6013,11 @@
     },
     {
       "ticker": "MASTEK",
-      "ytd": -24.73
+      "ytd": -25.89
     },
     {
       "ticker": "MATRIMONY",
-      "ytd": -2.74
+      "ytd": -3.1
     },
     {
       "ticker": "MAXHEALTH",
@@ -6061,7 +6061,7 @@
     },
     {
       "ticker": "MIDHANI",
-      "ytd": 18.31
+      "ytd": 16.84
     },
     {
       "ticker": "MINDACORP",
@@ -6077,11 +6077,11 @@
     },
     {
       "ticker": "MOTILALOFS",
-      "ytd": 56.78
+      "ytd": 55.67
     },
     {
       "ticker": "MOTHERSON",
-      "ytd": 35.15
+      "ytd": 34.68
     },
     {
       "ticker": "MPHASIS",
@@ -6097,27 +6097,27 @@
     },
     {
       "ticker": "MRPL",
-      "ytd": 3.47
+      "ytd": 1.05
     },
     {
       "ticker": "MSTCLTD",
-      "ytd": 22.88
+      "ytd": 23.4
     },
     {
       "ticker": "MTARTECH",
-      "ytd": 204.7
+      "ytd": 206.03
     },
     {
       "ticker": "MTNL",
-      "ytd": -34.36
+      "ytd": -35.42
     },
     {
       "ticker": "MUTHOOTFIN",
-      "ytd": -35.28
+      "ytd": -36.29
     },
     {
       "ticker": "NAM-INDIA",
-      "ytd": 16.94
+      "ytd": 13.45
     },
     {
       "ticker": "NATCOPHARM",
@@ -6125,23 +6125,23 @@
     },
     {
       "ticker": "NATIONALUM",
-      "ytd": -0.7
+      "ytd": -2.4
     },
     {
       "ticker": "NAVINFLUOR",
-      "ytd": 98.24
+      "ytd": 96.55
     },
     {
       "ticker": "NAZARA",
-      "ytd": 40.43
+      "ytd": 33.91
     },
     {
       "ticker": "NBCC",
-      "ytd": -40.47
+      "ytd": -40.9
     },
     {
       "ticker": "NCC",
-      "ytd": -28.0
+      "ytd": -30.12
     },
     {
       "ticker": "NEOGEN",
@@ -6161,7 +6161,7 @@
     },
     {
       "ticker": "NETWORK18",
-      "ytd": -46.21
+      "ytd": -47.53
     },
     {
       "ticker": "NEULANDLAB",
@@ -6169,19 +6169,19 @@
     },
     {
       "ticker": "NEWGEN",
-      "ytd": -53.5
+      "ytd": -54.59
     },
     {
       "ticker": "NH",
-      "ytd": 2.45
+      "ytd": 2.05
     },
     {
       "ticker": "NHPC",
-      "ytd": -2.94
+      "ytd": -1.07
     },
     {
       "ticker": "NIITLTD",
-      "ytd": -23.25
+      "ytd": -23.83
     },
     {
       "ticker": "NIITMTS",
@@ -6197,11 +6197,11 @@
     },
     {
       "ticker": "NMDC",
-      "ytd": -17.86
+      "ytd": -18.86
     },
     {
       "ticker": "NOCIL",
-      "ytd": -15.87
+      "ytd": -17.52
     },
     {
       "ticker": "NOVA",
@@ -6209,19 +6209,19 @@
     },
     {
       "ticker": "NTPC",
-      "ytd": -2.46
+      "ytd": -2.81
     },
     {
       "ticker": "NUVAMA",
-      "ytd": 22.29
+      "ytd": 21.16
     },
     {
       "ticker": "NUVOCO",
-      "ytd": -5.61
+      "ytd": -4.28
     },
     {
       "ticker": "OBEROIRLTY",
-      "ytd": 6.84
+      "ytd": 4.44
     },
     {
       "ticker": "OFSS",
@@ -6229,7 +6229,7 @@
     },
     {
       "ticker": "OIL",
-      "ytd": 2.89
+      "ytd": 0.48
     },
     {
       "ticker": "OLECTRA",
@@ -6241,11 +6241,11 @@
     },
     {
       "ticker": "ONGC",
-      "ytd": -3.01
+      "ytd": -2.93
     },
     {
       "ticker": "ORIENTCEM",
-      "ytd": -38.52
+      "ytd": -39.73
     },
     {
       "ticker": "ORIENTELEC",
@@ -6265,19 +6265,19 @@
     },
     {
       "ticker": "PARAGMILK",
-      "ytd": 25.59
+      "ytd": 18.99
     },
     {
       "ticker": "PARAS",
-      "ytd": 136.06
+      "ytd": 140.24
     },
     {
       "ticker": "PATANJALI",
-      "ytd": -43.87
+      "ytd": -44.82
     },
     {
       "ticker": "PATELENG",
-      "ytd": -9.99
+      "ytd": -12.39
     },
     {
       "ticker": "PAYTM",
@@ -6285,11 +6285,11 @@
     },
     {
       "ticker": "PCJEWELLER",
-      "ytd": 45.59
+      "ytd": 40.0
     },
     {
       "ticker": "PFC",
-      "ytd": -10.71
+      "ytd": -12.41
     },
     {
       "ticker": "PFIZER",
@@ -6309,15 +6309,15 @@
     },
     {
       "ticker": "PIDILITIND",
-      "ytd": 9.58
+      "ytd": 8.34
     },
     {
       "ticker": "PIIND",
-      "ytd": -58.72
+      "ytd": -60.34
     },
     {
       "ticker": "PNB",
-      "ytd": 17.26
+      "ytd": 17.68
     },
     {
       "ticker": "PNBHOUSING",
@@ -6329,15 +6329,15 @@
     },
     {
       "ticker": "POLICYBZR",
-      "ytd": -31.14
+      "ytd": -32.26
     },
     {
       "ticker": "POLYCAB",
-      "ytd": -3.76
+      "ytd": -4.93
     },
     {
       "ticker": "POLYMED",
-      "ytd": 8.45
+      "ytd": 10.87
     },
     {
       "ticker": "POLYPLEX",
@@ -6349,7 +6349,7 @@
     },
     {
       "ticker": "POWERGRID",
-      "ytd": 2.74
+      "ytd": 3.41
     },
     {
       "ticker": "POWMECH",
@@ -6357,7 +6357,7 @@
     },
     {
       "ticker": "PRAJIND",
-      "ytd": -27.36
+      "ytd": -28.13
     },
     {
       "ticker": "PRESTIGE",
@@ -6365,7 +6365,7 @@
     },
     {
       "ticker": "PRINCEPIPE",
-      "ytd": -5.28
+      "ytd": -7.14
     },
     {
       "ticker": "PRICOLLTD",
@@ -6381,7 +6381,7 @@
     },
     {
       "ticker": "PVRINOX",
-      "ytd": 64.35
+      "ytd": 61.34
     },
     {
       "ticker": "RAMCOCEAT",
@@ -6397,11 +6397,11 @@
     },
     {
       "ticker": "RBLBANK",
-      "ytd": 29.88
+      "ytd": 28.78
     },
     {
       "ticker": "RCF",
-      "ytd": -29.89
+      "ytd": -30.21
     },
     {
       "ticker": "RECLTD",
@@ -6413,7 +6413,7 @@
     },
     {
       "ticker": "RELIANCE",
-      "ytd": -21.22
+      "ytd": -21.25
     },
     {
       "ticker": "RELIGARE",
@@ -6421,11 +6421,11 @@
     },
     {
       "ticker": "RITES",
-      "ytd": -24.25
+      "ytd": -24.03
     },
     {
       "ticker": "RKFORGE",
-      "ytd": 76.6
+      "ytd": 71.55
     },
     {
       "ticker": "ROSSARI",
@@ -6449,11 +6449,11 @@
     },
     {
       "ticker": "RVNL",
-      "ytd": -49.37
+      "ytd": -49.45
     },
     {
       "ticker": "SAIL",
-      "ytd": 5.06
+      "ytd": 4.69
     },
     {
       "ticker": "SANOFI",
@@ -6465,7 +6465,7 @@
     },
     {
       "ticker": "SAPPHIRE",
-      "ytd": -23.85
+      "ytd": -25.96
     },
     {
       "ticker": "SARDAEN",
@@ -6477,15 +6477,15 @@
     },
     {
       "ticker": "SBICARD",
-      "ytd": -36.08
+      "ytd": -37.55
     },
     {
       "ticker": "SBILIFE",
-      "ytd": -12.09
+      "ytd": -14.22
     },
     {
       "ticker": "SBIN",
-      "ytd": 11.96
+      "ytd": 12.29
     },
     {
       "ticker": "SCHAEFFLER",
@@ -6497,7 +6497,7 @@
     },
     {
       "ticker": "SCI",
-      "ytd": -7.22
+      "ytd": 4.72
     },
     {
       "ticker": "SDF",
@@ -6505,7 +6505,7 @@
     },
     {
       "ticker": "SEAMECLTD",
-      "ytd": 26.66
+      "ytd": 26.06
     },
     {
       "ticker": "SELAM",
@@ -6513,15 +6513,15 @@
     },
     {
       "ticker": "SHAKTIPUMP",
-      "ytd": -54.05
+      "ytd": -54.91
     },
     {
       "ticker": "SHARDACROP",
-      "ytd": -25.65
+      "ytd": -26.21
     },
     {
       "ticker": "SHARDAMOTR",
-      "ytd": 21.46
+      "ytd": 21.57
     },
     {
       "ticker": "SHAREINDIA",
@@ -6549,11 +6549,11 @@
     },
     {
       "ticker": "RENUKA",
-      "ytd": -24.85
+      "ytd": -28.34
     },
     {
       "ticker": "SHRIRAMFIN",
-      "ytd": -12.14
+      "ytd": -13.83
     },
     {
       "ticker": "SHRIRAMPST",
@@ -6561,11 +6561,11 @@
     },
     {
       "ticker": "SHYAMMETL",
-      "ytd": 54.34
+      "ytd": 50.84
     },
     {
       "ticker": "SIEMENS",
-      "ytd": 23.52
+      "ytd": 20.52
     },
     {
       "ticker": "SIGNATURE",
@@ -6581,27 +6581,27 @@
     },
     {
       "ticker": "SKIPPER",
-      "ytd": 14.97
+      "ytd": 14.22
     },
     {
       "ticker": "SOBHA",
-      "ytd": -9.56
+      "ytd": -12.68
     },
     {
       "ticker": "SOLARINDS",
-      "ytd": 63.75
+      "ytd": 62.6
     },
     {
       "ticker": "SONACOMS",
-      "ytd": 108.95
+      "ytd": 104.91
     },
     {
       "ticker": "SONATSOFTW",
-      "ytd": -39.31
+      "ytd": -39.59
     },
     {
       "ticker": "SOUTHBANK",
-      "ytd": 35.62
+      "ytd": 27.15
     },
     {
       "ticker": "SPARC",
@@ -6609,7 +6609,7 @@
     },
     {
       "ticker": "SRF",
-      "ytd": -13.27
+      "ytd": -17.1
     },
     {
       "ticker": "SRHHYPOLTD",
@@ -6625,7 +6625,7 @@
     },
     {
       "ticker": "STLTECH",
-      "ytd": 422.98
+      "ytd": 427.12
     },
     {
       "ticker": "SUMICHEM",
@@ -6665,7 +6665,7 @@
     },
     {
       "ticker": "SUZLON",
-      "ytd": -39.05
+      "ytd": -40.88
     },
     {
       "ticker": "SWANENERGY",
@@ -6673,23 +6673,23 @@
     },
     {
       "ticker": "SYNGENE",
-      "ytd": -33.89
+      "ytd": -33.53
     },
     {
       "ticker": "SYRMA",
-      "ytd": 131.4
+      "ytd": 135.19
     },
     {
       "ticker": "TATACOMM",
-      "ytd": -2.32
+      "ytd": -5.22
     },
     {
       "ticker": "TATACONSUM",
-      "ytd": -1.04
+      "ytd": -2.82
     },
     {
       "ticker": "TATAELXSI",
-      "ytd": -25.78
+      "ytd": -26.27
     },
     {
       "ticker": "TATAMOTORS",
@@ -6697,39 +6697,39 @@
     },
     {
       "ticker": "TATAPOWER",
-      "ytd": -14.52
+      "ytd": -14.99
     },
     {
       "ticker": "TATASTEEL",
-      "ytd": -9.71
+      "ytd": -10.45
     },
     {
       "ticker": "TATATECH",
-      "ytd": 4.61
+      "ytd": 4.51
     },
     {
       "ticker": "TTML",
-      "ytd": -39.95
+      "ytd": -40.66
     },
     {
       "ticker": "TCS",
-      "ytd": -18.75
+      "ytd": -18.13
     },
     {
       "ticker": "TECHM",
-      "ytd": 22.58
+      "ytd": 22.35
     },
     {
       "ticker": "TECHNOE",
-      "ytd": -7.79
+      "ytd": -10.48
     },
     {
       "ticker": "TEJASNET",
-      "ytd": -9.42
+      "ytd": -12.34
     },
     {
       "ticker": "TEXRAIL",
-      "ytd": -18.1
+      "ytd": -17.6
     },
     {
       "ticker": "NIACL",
@@ -6741,7 +6741,7 @@
     },
     {
       "ticker": "THOMASCOOK",
-      "ytd": -13.61
+      "ytd": -14.77
     },
     {
       "ticker": "THYROCARE",
@@ -6769,15 +6769,15 @@
     },
     {
       "ticker": "TITAN",
-      "ytd": 17.49
+      "ytd": 18.93
     },
     {
       "ticker": "TNPL",
-      "ytd": -4.65
+      "ytd": -4.14
     },
     {
       "ticker": "TORNTPHARM",
-      "ytd": 34.34
+      "ytd": 33.83
     },
     {
       "ticker": "TORNTPOWER",
@@ -6789,7 +6789,7 @@
     },
     {
       "ticker": "TRIDENT",
-      "ytd": -3.86
+      "ytd": -6.98
     },
     {
       "ticker": "TRIVENI",
@@ -6805,7 +6805,7 @@
     },
     {
       "ticker": "TVSMOTOR",
-      "ytd": 12.61
+      "ytd": 12.53
     },
     {
       "ticker": "TVSSCS",
@@ -6817,15 +6817,15 @@
     },
     {
       "ticker": "UBL",
-      "ytd": -22.45
+      "ytd": -21.91
     },
     {
       "ticker": "UCOBANK",
-      "ytd": -21.33
+      "ytd": -22.29
     },
     {
       "ticker": "UFLEX",
-      "ytd": 5.42
+      "ytd": 3.3
     },
     {
       "ticker": "UGRASEN",
@@ -6837,7 +6837,7 @@
     },
     {
       "ticker": "UNIONBANK",
-      "ytd": 30.79
+      "ytd": 29.85
     },
     {
       "ticker": "UNIPARTS",
@@ -6845,7 +6845,7 @@
     },
     {
       "ticker": "UNITDSPR",
-      "ytd": 1.12
+      "ytd": 0.77
     },
     {
       "ticker": "UNOMINDA",
@@ -6853,7 +6853,7 @@
     },
     {
       "ticker": "UPL",
-      "ytd": -37.5
+      "ytd": -38.69
     },
     {
       "ticker": "UTIAMC",
@@ -6877,15 +6877,15 @@
     },
     {
       "ticker": "VBL",
-      "ytd": -12.57
+      "ytd": -12.72
     },
     {
       "ticker": "VEDL",
-      "ytd": -61.24
+      "ytd": -61.61
     },
     {
       "ticker": "VENKEYS",
-      "ytd": -16.32
+      "ytd": -17.38
     },
     {
       "ticker": "VESUVIUS",
@@ -6901,11 +6901,11 @@
     },
     {
       "ticker": "VIPIND",
-      "ytd": -41.52
+      "ytd": -42.37
     },
     {
       "ticker": "VOLTAS",
-      "ytd": -14.76
+      "ytd": -13.48
     },
     {
       "ticker": "VRLLOG",
@@ -6921,11 +6921,11 @@
     },
     {
       "ticker": "VTL",
-      "ytd": 20.07
+      "ytd": 16.93
     },
     {
       "ticker": "WABAG",
-      "ytd": 40.37
+      "ytd": 44.15
     },
     {
       "ticker": "WELCORP",
@@ -6933,15 +6933,15 @@
     },
     {
       "ticker": "WELSPUNLIV",
-      "ytd": 108.64
+      "ytd": 97.92
     },
     {
       "ticker": "WESTLIFE",
-      "ytd": 7.59
+      "ytd": 2.57
     },
     {
       "ticker": "WHIRLPOOL",
-      "ytd": -11.67
+      "ytd": -14.24
     },
     {
       "ticker": "WILLAMAGOR",
@@ -6949,7 +6949,7 @@
     },
     {
       "ticker": "WIPRO",
-      "ytd": -26.42
+      "ytd": -26.52
     },
     {
       "ticker": "WOCKPHARM",
@@ -6965,19 +6965,19 @@
     },
     {
       "ticker": "YESBANK",
-      "ytd": -14.05
+      "ytd": -14.75
     },
     {
       "ticker": "ZEEL",
-      "ytd": -30.27
+      "ytd": -32.2
     },
     {
       "ticker": "ZENTEC",
-      "ytd": 41.36
+      "ytd": 43.66
     },
     {
       "ticker": "ZENSARTECH",
-      "ytd": -17.32
+      "ytd": -18.72
     },
     {
       "ticker": "ZOMATO",
@@ -6989,7 +6989,7 @@
     },
     {
       "ticker": "ZYDUSLIFE",
-      "ytd": 45.48
+      "ytd": 45.89
     }
   ]
 }
